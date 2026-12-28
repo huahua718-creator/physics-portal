@@ -3,7 +3,7 @@ const path = require('path');
 
 const rootDir = __dirname;
 const ignoreDirs = ['.git', '.vercel', 'node_modules', 'gas', 'shared'];
-const githubRepoBase = 'https://github.com/yiHua-teach/physics-portal/blob/main';
+const githubRepoBase = 'https://github.com/huahua718-creator/physics-portal/blob/main';
 
 // 單元分類中文標籤與預設徽章（可自由擴充資料夾）
 const categoryMetaDefaults = {

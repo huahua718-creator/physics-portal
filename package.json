@@ -14,14 +14,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yiHua-teach/physics-portal.git"
+    "url": "git+https://github.com/huahua718-creator/physics-portal.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/yiHua-teach/physics-portal/issues"
+    "url": "https://github.com/huahua718-creator/physics-portal/issues"
   },
-  "homepage": "https://github.com/yiHua-teach/physics-portal#readme"
+  "homepage": "https://github.com/huahua718-creator/physics-portal#readme"
 }
