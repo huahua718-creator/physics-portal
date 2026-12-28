@@ -19,7 +19,6 @@
 .library #projects-list > * { margin:0 }
 .library #projects-list > div { grid-column:1/-1 }
 .library article { display:flex; flex-direction:column; min-width:0 }
-.library article > div:last-child { margin-top:auto }
 .rail { display:flex; gap:7px; overflow-x:auto; scrollbar-width:thin }
 .action {
     white-space:nowrap; padding:7px 12px; font-size:13px; font-weight:700;
@@ -122,4 +121,36 @@ dialog button:disabled { opacity:.35 }
     #drawer-header-drag > div { min-width:0 }
     #drawer-title { overflow-wrap:anywhere; line-height:1.35 }
     #drawer-header-drag > button:last-child { flex-shrink:0 }
+}
+
+/* Search-first home and compact tool results. */
+#catalog-title { display:none }
+.library #catalog-title { display:block; color:#f3f8ff; font-size:clamp(18px, 3vw, 26px); font-weight:800 }
+.library #drawer-title, .library #drawer-subtitle { display:none }
+.library #drawer-category-icon { display:flex; flex-shrink:0 }
+.library #drawer-header-drag { border-bottom:0 }
+.library #catalog-controls { background:transparent; border-bottom:0 }
+.library #search-input {
+    min-height:48px; font-size:16px; padding-right:40px;
+    border-color:#46648b; background:#0b1528;
+}
+#search-input::-webkit-search-cancel-button { display:none }
+#search-input:focus-visible, .project-title a:focus-visible { outline:2px solid #7dd3fc; outline-offset:2px }
+#result-bar {
+    display:flex; align-items:center; justify-content:space-between; gap:10px;
+    min-height:40px; padding:4px 16px; color:#b7c9e2; font-size:13px;
+    border-bottom:1px solid #ffffff18;
+}
+#reset-filters { padding:4px 9px; font-size:12px }
+.library #projects-list { gap:12px; grid-template-columns:repeat(auto-fill,minmax(min(100%,355px),1fr)) }
+.library .project-title { font-size:17px; line-height:1.4 }
+.card-tools { margin:8px 0 0 }
+.library article > div:nth-last-child(2) { margin-top:auto }
+.project-title a:hover { color:#7dd3fc; text-decoration:underline }
+@media(max-width:540px) {
+    .library #drawer-category-icon { display:none }
+    .library #drawer-header-drag { flex-wrap:wrap }
+    .library #catalog-title { font-size:18px }
+    .library #catalog-controls { padding-top:6px }
+    .library #projects-list { padding-top:10px }
 }

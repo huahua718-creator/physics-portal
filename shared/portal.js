@@ -131,14 +131,15 @@ let levelFilter = '';
 byId('level-filter').onclick = event => {
     const level = event.target.dataset.level;
     if (level === undefined) return;
+    selectLevel(level);
+    switchCategoryFilter(currentCategoryFilter);
+};
+function selectLevel(level) {
     levelFilter = level;
-    for (const button of event.currentTarget.children) {
+    for (const button of byId('level-filter').children) {
         button.setAttribute('aria-pressed', button.dataset.level === level);
     }
-    renderDrawerCategoryPills();
-    renderProjectsList();
-    byId('projects-list').scrollTop = 0;
-};
+}
 
 function readList(name) {
     try {
@@ -156,17 +157,57 @@ function setLibrary(on) {
     if (!on) requestAnimationFrame(resumeLab);
     document.body.classList.toggle('library', on);
     byId('mode').textContent = on ? '3D 實驗室' : '資源館';
-    localStorage.setItem('portal-view', on ? 'grid' : 'lab');
+    if (isDrawerOpen && on) renderProjectsList();
 }
 function openLibrary(focus = true) {
     setLibrary(true);
-    focusDeskItem('all');
+    if (!isDrawerOpen) openDrawerWithCategory(currentCategoryFilter);
     if (focus) byId('search-input').focus();
 }
 function toggleLibrary() {
     if (library) resetCameraAndCloseDrawer();
     else setLibrary(true);
 }
+function normalizeSearch(value) {
+    return value.normalize('NFKC').toLowerCase().trim().replace(/\s+/g, ' ');
+}
+const searchIndex = new Map(PROJECTS_DATA.map(project => {
+    const category = CATEGORY_META[project.category];
+    return [project.id, {
+        title: normalizeSearch(project.title),
+        keywords: normalizeSearch([project.badge, category?.shortName,
+            ...project.levels, ...project.tags, topicKeywords(project.id)].join(' ')),
+        description: normalizeSearch(project.description)
+    }];
+}));
+
+function findProjects(items, query) {
+    if (!query) return items;
+    const terms = query.split(' ');
+    return items.map(project => {
+        const {title, keywords, description} = searchIndex.get(project.id);
+        const matches = terms.map(term =>
+            title.includes(term) ? 4 : keywords.includes(term) ? 2 : description.includes(term) ? 1 : 0);
+        return {project, score: matches.every(Boolean)
+            ? matches.reduce((sum, match) => sum + match, title.includes(query) ? 4 : 0)
+            : 0};
+    }).filter(result => result.score)
+        .sort((a, b) => b.score - a.score)
+        .map(result => result.project);
+}
+
+byId('search-input').addEventListener('input', () => {
+    renderProjectsList();
+    byId('projects-list').scrollTop = 0;
+});
+
+function resetFilters() {
+    byId('search-input').value = '';
+    selectLevel('');
+    switchCategoryFilter('all');
+    byId('search-input').focus();
+}
+
 function collectionItems() {
     if (collection === 'offline') return PROJECTS_DATA.filter(p => p.offline);
     return collection === 'all' ? PROJECTS_DATA : saved[collection].map(id => projects.get(id));

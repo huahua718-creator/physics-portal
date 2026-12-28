@@ -183,6 +183,7 @@ console.log(`✅ index.html 與 games.html 已成功自動生成！總計 ${proj
 
 // Keep each offline release consistent, including locally bundled dependencies.
 const shell = ['index.html', 'portal.webmanifest', 'shared/portal.css', 'shared/portal.js',
+    'shared/atlas.css', 'shared/atlas.js',
     'shared/icon-192.png', 'shared/icon-512.png', 'thermodynamics/styles.css',
     ...fs.readdirSync(path.join(rootDir, 'shared/vendor')).filter(f => !f.endsWith('.txt')).map(f => 'shared/vendor/' + f),
     ...projects.filter(p => p.offline).map(p => p.demoUrl)];

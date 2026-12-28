@@ -1,9 +1,11 @@
-const cacheName = 'hwaba-c29f8d69b224';
+const cacheName = 'hwaba-b11e0b4c4fe6';
 const files = [
     "index.html",
     "portal.webmanifest",
     "shared/portal.css",
     "shared/portal.js",
+    "shared/atlas.css",
+    "shared/atlas.js",
     "shared/icon-192.png",
     "shared/icon-512.png",
     "thermodynamics/styles.css",

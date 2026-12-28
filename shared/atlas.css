@@ -1,0 +1,175 @@
+/* A searchable catalog styled as a modern science atlas. */
+#atlas-hero .atlas-intro,
+#atlas-hero .atlas-scanner { display:none }
+body.library #tools-drawer {
+    background:#f4f1e8;
+    color:#102534;
+    padding-inline:0;
+    --catalog-pad:max(18px, calc((100% - 1120px) / 2));
+}
+.library #drawer-header-drag {
+    padding-inline:var(--catalog-pad);
+    background:#0e2736;
+    border-bottom:1px solid #ffffff25;
+}
+.library #catalog-title { color:#f8fbfa; font-size:18px; letter-spacing:.04em }
+.library #catalog-controls { padding:0 0 10px; gap:8px }
+.library #atlas-hero {
+    display:grid;
+    grid-template-columns:1.15fr 1fr;
+    align-items:center;
+    gap:clamp(16px, 4vw, 52px);
+    padding:20px var(--catalog-pad);
+    background:#102e40;
+    color:#fff;
+}
+.library #atlas-hero .atlas-intro,
+.library #atlas-hero .atlas-scanner { display:block }
+.atlas-intro h2 {
+    margin:0 0 13px;
+    font-size:clamp(32px,5vw,62px);
+    line-height:1.12;
+    font-weight:850;
+    letter-spacing:-.04em;
+}
+.library #search-input {
+    background:#fffcf5;
+    color:#102534;
+    border-color:#a3b9b1;
+}
+.library #search-input::placeholder { color:#50646e }
+.library #clear-search-btn { color:#245a52 }
+.atlas-scanner canvas {
+    display:block;
+    width:100%;
+    height:clamp(105px, 14vw, 185px);
+    background:#0c2635;
+    border:1px solid #b1f2e550;
+    border-radius:5px;
+    touch-action:none;
+    cursor:ew-resize;
+}
+.scan-controls { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:5px }
+.scan-controls label { color:#c5dedc; font-size:12px }
+.scan-controls input { width:min(43%,170px); margin:0; accent-color:#82e9ca; cursor:ew-resize }
+.library #collections,
+.library #drawer-cat-pills,
+.library #level-filter,
+.library #result-bar,
+.library #projects-list,
+.library #tools-drawer > div:last-child { padding-inline:var(--catalog-pad) }
+.library #collections { padding-top:5px }
+.library #result-bar { min-height:32px; color:#465b61; border-color:#d3d8cf }
+.library #drawer-cat-pills .cat-pill,
+.library #collections .action,
+.library #level-filter .action,
+.library #reset-filters,
+.library article .action {
+    background:#fffcf5;
+    color:#244a45;
+    border:1px solid #9cafab;
+}
+.library #drawer-cat-pills [aria-pressed=true],
+.library #collections [aria-pressed=true],
+.library #level-filter [aria-pressed=true],
+.library article .action[aria-pressed=true] {
+    background:#126350;
+    color:white;
+    border-color:#126350;
+}
+.library #projects-list {
+    grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));
+    padding-top:14px;
+    padding-bottom:18px;
+}
+.library #projects-list article {
+    background:#fffcf5;
+    border-color:#d3d8cf;
+    color:#102534;
+    box-shadow:0 2px 6px #24392b14;
+}
+.library #projects-list article:hover { border-color:#639786 }
+.library .project-title { color:#102534 }
+.atlas-title-link { text-align:left }
+.atlas-title-link:hover { color:#126350; text-decoration:underline }
+.library article p,
+.library #projects-list > div > p { color:#334e54 }
+.library .topic-heading { border-color:#bdccc3 }
+.library .topic-heading h3 { color:#1a6456 }
+.library #tools-drawer > div:last-child { background:#0e2736; color:#dbe8e7 }
+.library .atlas-catalog-preview {
+    width:100%;
+    height:110px;
+    object-fit:cover;
+    border-radius:7px;
+    margin-bottom:10px;
+    order:-1;
+    background:#102e40;
+}
+
+#atlas-reader {
+    width:min(1160px, calc(100% - 28px));
+    max-width:none;
+    max-height:94dvh;
+    color:#102534;
+    background:#f4f1e8;
+    border:1px solid #c6cec1;
+    border-radius:12px;
+    padding:clamp(10px,2vw,20px);
+}
+.atlas-reader-top,.atlas-turns {
+    display:flex;align-items:center;justify-content:space-between;gap:8px;
+    color:#465b61;font-size:13px;
+}
+.atlas-button {
+    display:inline-block;
+    background:#fffcf5;
+    color:#153b34;
+    border:1px solid #9cafab;
+    border-radius:6px;
+    padding:7px 12px;
+    font-size:13px;
+    font-weight:750;
+}
+.atlas-button.primary { background:#126350;color:white;border-color:#126350 }
+.atlas-button:hover:enabled, a.atlas-button:hover { box-shadow:inset 0 0 0 1px currentColor }
+#page-frame {
+    position:relative; isolation:isolate; overflow:hidden; margin:12px 0;
+    border:1px solid #d3d8cf;border-radius:8px;box-shadow:0 5px 18px #2637251a;
+}
+.atlas-sheet { display:grid;grid-template-columns:1.25fr 1fr;background:#fffcf5 }
+.atlas-plate {
+    display:grid;align-content:center;gap:8px;background:#0e2736;color:#c0ddd9;
+    margin:0;padding:clamp(10px,2vw,20px);font-size:12px;
+}
+.atlas-plate img, #atlas-placeholder {
+    width:100%;aspect-ratio:16/9;object-fit:contain;
+    border:1px solid #c7f0db35;background:#102e40;
+}
+#atlas-placeholder { display:grid;place-items:center;font-size:46px }
+.atlas-copy { padding:clamp(14px,3.5vw,40px) }
+#atlas-levels {
+    margin:0 0 5px;color:#126350;font-size:13px;min-height:1.2em;font-weight:800;
+}
+#page-title { font-size:clamp(23px,3.2vw,43px);line-height:1.23;font-weight:850;overflow-wrap:anywhere }
+#atlas-description { color:#334e54;margin:12px 0;line-height:1.65 }
+#atlas-related { display:flex;gap:6px;flex-wrap:wrap;margin-top:14px }
+#atlas-related button { text-align:left }
+#page-frame .departing {position:absolute;inset:0;width:100%;pointer-events:none;z-index:1}
+#page-light {position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+
+@media(max-width:680px){
+    .library #atlas-hero { grid-template-columns:minmax(0,1.05fr) minmax(110px,.95fr);gap:9px;padding-block:10px }
+    .atlas-intro h2 { font-size:26px;margin-bottom:8px }
+    .library #search-input { min-height:41px; padding-right:23px }
+    .atlas-scanner canvas { height:auto;aspect-ratio:2.25 }
+    .scan-controls { flex-wrap:wrap;gap:0 }
+    .scan-controls label { font-size:11px;line-height:1.3 }
+    .scan-controls input { width:100% }
+    .atlas-sheet { grid-template-columns:1fr }
+}
+
+.library .project-category { background:#e3eee8; color:#225a4d; border-color:#a7c0b6 }
+.library .offline-tag { color:#136455 }
+.library [data-utility] { background:#edf2eb; color:#28594f; border-color:#bacdc1 }
+.library [data-utility]:hover { background:#dcebe2; border-color:#7ca797 }
