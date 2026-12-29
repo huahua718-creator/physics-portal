@@ -1,8 +1,6 @@
 require('dotenv').config(); // 🌟 自動讀取同目錄下的 .env 檔案
 const fs = require('fs');
 const path = require('path');
-const fs = require('fs');
-const path = require('path');
 
 // 🌟 請將您的 API Key 貼在此處（或設為環境變數 GEMINI_API_KEY）
 // 🌟 保持這樣即可，絕對不要將明文金鑰貼在這裡
