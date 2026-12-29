@@ -1,0 +1,1873 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>偏振光與偏振片</title>
+  <meta name="portal-levels" content="高中,進階">
+  <meta name="description" content="旋轉偏振片比較透射光強，探索雙片、三片偏振片與日常生活中的偏振現象。">
+  <meta name="portal-tags" content="光學,偏振光,偏振片,馬呂斯定律,互動模擬">
+  <style>*,::backdrop,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#3b82f680;--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Noto Sans TC,Inter,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:initial}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:initial;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:initial}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.pointer-events-none{pointer-events:none}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.bottom-2\.5{bottom:.625rem}.left-3{left:.75rem}.right-3{right:.75rem}.top-0{top:0}.top-3{top:.75rem}.z-40{z-index:40}.mx-auto{margin-left:auto;margin-right:auto}.mb-0\.5{margin-bottom:.125rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mr-1{margin-right:.25rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-2\.5{height:.625rem}.h-3{height:.75rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-9{height:2.25rem}.h-\[135px\]{height:135px}.h-\[170px\]{height:170px}.h-\[175px\]{height:175px}.h-\[260px\]{height:260px}.h-\[300px\]{height:300px}.h-\[320px\]{height:320px}.h-\[390px\]{height:390px}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-2\.5{width:.625rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-9{width:2.25rem}.w-full{width:100%}.max-w-7xl{max-width:80rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.grid-cols-5{grid-template-columns:repeat(5,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-3\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.875rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.875rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77/var(--tw-border-opacity,1))}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36/var(--tw-border-opacity,1))}.border-amber-500\/40{border-color:#f59e0b66}.border-amber-700{--tw-border-opacity:1;border-color:rgb(180 83 9/var(--tw-border-opacity,1))}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208/var(--tw-border-opacity,1))}.border-emerald-500{--tw-border-opacity:1;border-color:rgb(16 185 129/var(--tw-border-opacity,1))}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254/var(--tw-border-opacity,1))}.border-indigo-700{--tw-border-opacity:1;border-color:rgb(67 56 202/var(--tw-border-opacity,1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211/var(--tw-border-opacity,1))}.border-rose-500{--tw-border-opacity:1;border-color:rgb(244 63 94/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225/var(--tw-border-opacity,1))}.border-slate-900{--tw-border-opacity:1;border-color:rgb(15 23 42/var(--tw-border-opacity,1))}.border-teal-200{--tw-border-opacity:1;border-color:rgb(153 246 228/var(--tw-border-opacity,1))}.border-teal-300{--tw-border-opacity:1;border-color:rgb(94 234 212/var(--tw-border-opacity,1))}.border-teal-700{--tw-border-opacity:1;border-color:rgb(15 118 110/var(--tw-border-opacity,1))}.border-warmborder{--tw-border-opacity:1;border-color:rgb(230 223 211/var(--tw-border-opacity,1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-amber-50\/95{background-color:#fffbebf2}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11/var(--tw-bg-opacity,1))}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6/var(--tw-bg-opacity,1))}.bg-amber-900\/75{background-color:#78350fbf}.bg-blue-500{--tw-bg-opacity:1;background-color:rgb(59 130 246/var(--tw-bg-opacity,1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245/var(--tw-bg-opacity,1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129/var(--tw-bg-opacity,1))}.bg-indigo-100{--tw-bg-opacity:1;background-color:rgb(224 231 255/var(--tw-bg-opacity,1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255/var(--tw-bg-opacity,1))}.bg-indigo-50\/95{background-color:#eef2fff2}.bg-indigo-500{--tw-bg-opacity:1;background-color:rgb(99 102 241/var(--tw-bg-opacity,1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229/var(--tw-bg-opacity,1))}.bg-opticbg{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-rose-100{--tw-bg-opacity:1;background-color:rgb(255 228 230/var(--tw-bg-opacity,1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242/var(--tw-bg-opacity,1))}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240/var(--tw-bg-opacity,1))}.bg-slate-300{--tw-bg-opacity:1;background-color:rgb(203 213 225/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-slate-700{--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42/var(--tw-bg-opacity,1))}.bg-slate-900\/60{background-color:#0f172a99}.bg-teal-100{--tw-bg-opacity:1;background-color:rgb(204 251 241/var(--tw-bg-opacity,1))}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250/var(--tw-bg-opacity,1))}.bg-teal-50\/70{background-color:#f0fdfab3}.bg-teal-50\/95{background-color:#f0fdfaf2}.bg-teal-500{--tw-bg-opacity:1;background-color:rgb(20 184 166/var(--tw-bg-opacity,1))}.bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136/var(--tw-bg-opacity,1))}.bg-warmbg{--tw-bg-opacity:1;background-color:rgb(250 248 243/var(--tw-bg-opacity,1))}.bg-warmbg\/50{background-color:#faf8f380}.bg-warmbg\/60{background-color:#faf8f399}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/20{background-color:#fff3}.bg-white\/95{background-color:#fffffff2}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.from-amber-500{--tw-gradient-from:#f59e0b var(--tw-gradient-from-position);--tw-gradient-to:#f59e0b00 var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.to-teal-600{--tw-gradient-to:#0d9488 var(--tw-gradient-to-position)}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-4{padding:1rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-2\.5{padding-bottom:.625rem}.pl-5{padding-left:1.25rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138/var(--tw-text-opacity,1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6/var(--tw-text-opacity,1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9/var(--tw-text-opacity,1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235/var(--tw-text-opacity,1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105/var(--tw-text-opacity,1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59/var(--tw-text-opacity,1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229/var(--tw-text-opacity,1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202/var(--tw-text-opacity,1))}.text-indigo-800{--tw-text-opacity:1;color:rgb(55 48 163/var(--tw-text-opacity,1))}.text-indigo-900{--tw-text-opacity:1;color:rgb(49 46 129/var(--tw-text-opacity,1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72/var(--tw-text-opacity,1))}.text-rose-900{--tw-text-opacity:1;color:rgb(136 19 55/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300\/80{color:#cbd5e1cc}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-teal-600{--tw-text-opacity:1;color:rgb(13 148 136/var(--tw-text-opacity,1))}.text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110/var(--tw-text-opacity,1))}.text-teal-800{--tw-text-opacity:1;color:rgb(17 94 89/var(--tw-text-opacity,1))}.text-teal-900{--tw-text-opacity:1;color:rgb(19 78 74/var(--tw-text-opacity,1))}.text-warmtext{--tw-text-opacity:1;color:rgb(43 50 56/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.opacity-80{opacity:.8}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 #0000000d;--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color)}.shadow-inner,.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 #0000000d;--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.outline{outline-style:solid}.backdrop-blur{--tw-backdrop-blur:blur(8px)}.backdrop-blur,.backdrop-blur-sm{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1)}.duration-150,.transition-colors{transition-duration:.15s}.hover\:border-amber-300:hover{--tw-border-opacity:1;border-color:rgb(252 211 77/var(--tw-border-opacity,1))}.hover\:bg-amber-100:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.hover\:bg-amber-200:hover{--tw-bg-opacity:1;background-color:rgb(253 230 138/var(--tw-bg-opacity,1))}.hover\:bg-amber-50:hover{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.hover\:bg-indigo-50:hover{--tw-bg-opacity:1;background-color:rgb(238 242 255/var(--tw-bg-opacity,1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202/var(--tw-bg-opacity,1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.hover\:bg-slate-600:hover{--tw-bg-opacity:1;background-color:rgb(71 85 105/var(--tw-bg-opacity,1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85/var(--tw-bg-opacity,1))}.hover\:bg-teal-200:hover{--tw-bg-opacity:1;background-color:rgb(153 246 228/var(--tw-bg-opacity,1))}.hover\:bg-teal-700:hover{--tw-bg-opacity:1;background-color:rgb(15 118 110/var(--tw-bg-opacity,1))}.hover\:text-amber-600:hover{--tw-text-opacity:1;color:rgb(217 119 6/var(--tw-text-opacity,1))}@media (min-width:640px){.sm\:block{display:block}.sm\:h-\[300px\]{height:300px}.sm\:h-\[360px\]{height:360px}.sm\:h-\[400px\]{height:400px}.sm\:h-\[450px\]{height:450px}.sm\:p-5{padding:1.25rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-6{padding-top:1.5rem;padding-bottom:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:1024px){.lg\:col-span-4{grid-column:span 4/span 4}.lg\:col-span-5{grid-column:span 5/span 5}.lg\:col-span-7{grid-column:span 7/span 7}.lg\:col-span-8{grid-column:span 8/span 8}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}</style>
+  <style>
+    body {
+      background-color: #FAF8F3;
+      color: #2B3238;
+      font-family: 'Noto Sans TC', 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* 自訂滑桿樣式，適合大屏與觸控 */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 8px;
+      border-radius: 999px;
+      background: #E6DFD3;
+      outline: none;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #D97706;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.12);
+    }
+    input[type="range"].teal-slider::-webkit-slider-thumb {
+      background: #0D9488;
+    }
+    input[type="range"].indigo-slider::-webkit-slider-thumb {
+      background: #4F46E5;
+    }
+
+    /* 互動畫布防止觸控捲動 */
+    .interactive-canvas {
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    /* 課堂提問模式遮罩動畫 */
+    .conclusion-mask {
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+    .tab-panel {
+      display: none;
+      animation: fadeIn 0.25s ease;
+    }
+    .tab-panel.active {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- ================= 頂部導覽列 ================= -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-warmborder shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <!-- 標題 -->
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-teal-600 flex items-center justify-center text-white shadow-sm shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9" />
+            <line x1="12" y1="3" x2="12" y2="21" />
+            <line x1="7.5" y1="4.5" x2="7.5" y2="19.5" opacity="0.6" />
+            <line x1="16.5" y1="4.5" x2="16.5" y2="19.5" opacity="0.6" />
+          </svg>
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-bold tracking-tight text-warmtext leading-tight">偏振光與偏振片</h1>
+          <p class="text-[11px] text-slate-500 hidden sm:block">中學物理課堂互動模擬 · 快捷鍵 [1-4] 切換分頁 · [Space] 暫停 · [H] 提問模式</p>
+        </div>
+      </div>
+
+      <!-- 課堂提問模式開關 -->
+      <div class="flex items-center gap-2">
+        <button id="btnQuizMode" onclick="toggleQuizMode()"
+          class="flex items-center gap-2 px-3 py-1.5 rounded-xl border border-warmborder bg-warmbg hover:bg-amber-50 text-xs sm:text-sm font-medium transition cursor-pointer">
+          <span id="quizModeDot" class="w-2.5 h-2.5 rounded-full bg-slate-300 transition-colors"></span>
+          <span>課堂提問模式</span>
+          <span id="quizModeLabel" class="text-[11px] px-1.5 py-0.5 rounded bg-slate-200 text-slate-600">關</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 分頁導覽按鈕 -->
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 pb-2.5">
+      <nav class="grid grid-cols-2 lg:grid-cols-4 gap-2" role="tablist">
+        <button onclick="switchTab(1)" id="tabBtn1" class="tab-btn px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 border cursor-pointer">
+          <span class="w-5 h-5 rounded-full text-[11px] flex items-center justify-center bg-white/20">1</span>
+          <span>單片偏振片</span>
+        </button>
+        <button onclick="switchTab(2)" id="tabBtn2" class="tab-btn px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 border cursor-pointer">
+          <span class="w-5 h-5 rounded-full text-[11px] flex items-center justify-center bg-white/20">2</span>
+          <span>馬呂斯定律與三片悖論</span>
+        </button>
+        <button onclick="switchTab(3)" id="tabBtn3" class="tab-btn px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 border cursor-pointer">
+          <span class="w-5 h-5 rounded-full text-[11px] flex items-center justify-center bg-white/20">3</span>
+          <span>孔雀膠帶變色魔術</span>
+        </button>
+        <button onclick="switchTab(4)" id="tabBtn4" class="tab-btn px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 border cursor-pointer">
+          <span class="w-5 h-5 rounded-full text-[11px] flex items-center justify-center bg-white/20">4</span>
+          <span>生活應用與隨堂測驗</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= 主內容區 ================= -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-6">
+
+    <!-- ==================== 分頁 1：偏振光與單片偏振片 ==================== -->
+    <section id="tab1" class="tab-panel active">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- 左側 3D 光學實驗畫布 -->
+        <div class="lg:col-span-8 flex flex-col gap-3">
+          <div class="bg-white rounded-2xl border border-warmborder shadow-sm overflow-hidden">
+            <!-- 工具列 -->
+            <div class="px-4 py-2.5 border-b border-warmborder flex flex-wrap items-center justify-between gap-2 bg-warmbg/50">
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <span class="text-xs font-bold text-slate-500 mr-1">視角：</span>
+                <button onclick="setCam1('iso')" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-warmborder hover:bg-amber-50 hover:border-amber-300 transition cursor-pointer">3D 斜視</button>
+                <button onclick="setCam1('front')" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-warmborder hover:bg-amber-50 hover:border-amber-300 transition cursor-pointer">正視截面</button>
+                <button onclick="setCam1('top')" class="px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-warmborder hover:bg-amber-50 hover:border-amber-300 transition cursor-pointer">俯視</button>
+              </div>
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <button onclick="togglePlay()" class="play-btn px-3 py-1 rounded-lg text-xs font-bold bg-indigo-600 text-white hover:bg-indigo-700 transition cursor-pointer">⏸ 暫停</button>
+                <button onclick="toggleSlowMo()" class="slow-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-warmborder hover:bg-slate-50 transition cursor-pointer">🐢 慢動作</button>
+                <button onclick="toggleFenceAnalogy()" id="btnFence" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-100 text-amber-800 border border-amber-300 hover:bg-amber-200 transition cursor-pointer">🪵 柵欄與繩波類比：關</button>
+              </div>
+            </div>
+            <!-- 3D Canvas -->
+            <div class="relative bg-opticbg w-full h-[320px] sm:h-[400px]">
+              <canvas id="canvas1" class="interactive-canvas w-full h-full block"></canvas>
+              <div class="absolute bottom-2.5 left-3 text-[11px] text-slate-300/80 bg-slate-900/60 px-2.5 py-1 rounded-lg pointer-events-none">
+                💡 拖曳畫布可自由旋轉 3D 視角
+              </div>
+              <div id="fenceBadge" class="hidden absolute top-3 right-3 text-xs font-bold text-amber-200 bg-amber-900/75 border border-amber-500/40 px-3 py-1.5 rounded-xl pointer-events-none">
+                🪵 類比模式：只有與柵欄縫隙平行的「橫波」能通過！（縱波如聲波無法被偏振）
+              </div>
+            </div>
+          </div>
+
+          <!-- 核心結論卡片（支援課堂提問模式） -->
+          <div class="conclusion-card relative bg-white rounded-2xl border border-warmborder p-4 shadow-sm overflow-hidden" data-id="c1">
+            <h3 class="text-sm font-bold text-amber-700 mb-1.5 flex items-center gap-1.5">
+              <span>📌 核心觀念與結論</span>
+            </h3>
+            <ul class="text-sm text-slate-700 space-y-1.5 list-disc pl-5 leading-relaxed">
+              <li><b>自然光（非偏振光）</b>：電場在垂直於傳播方向的平面上，向各個方向均勻振動。</li>
+              <li><b>起偏振片</b>：只允許電場平行於「透光軸」的分量通過，將自然光轉化為單一振動方向的<b>線性偏振光</b>。</li>
+              <li><b>光強減半法則</b>：無論如何旋轉單片偏振片，穿透光強恆為入射自然光強的一半（<span class="font-mono font-bold text-teal-700">I₁ = 50% I₀</span>），改變的只有偏振方向。</li>
+              <li><b>橫波證明</b>：光能產生偏振現象，是證明光波為「橫波」的關鍵證據（縱波沿傳播方向振動，無法被柵欄過濾）。</li>
+            </ul>
+            <!-- 課堂提問遮罩 -->
+            <div class="conclusion-mask hidden absolute inset-0 bg-amber-50/95 backdrop-blur-sm flex flex-col items-center justify-center p-4 text-center cursor-pointer" onclick="revealConclusion(this)">
+              <span class="text-2xl mb-1">🤔</span>
+              <p class="font-bold text-amber-900 text-sm">課堂提問：旋轉單片偏振片時，右側光強度會改變嗎？為什麼？</p>
+              <span class="mt-2 px-3 py-1 rounded-full bg-amber-600 text-white text-xs font-bold shadow-sm">點擊揭曉核心結論</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右側控制與儀表板 -->
+        <div class="lg:col-span-4 flex flex-col gap-4">
+          <!-- 偏振片角度控制 -->
+          <div class="bg-white rounded-2xl border border-warmborder p-4 shadow-sm">
+            <div class="flex items-center justify-between mb-2">
+              <label class="text-sm font-bold text-warmtext">偏振片透光軸角度 (θ₁)</label>
+              <span id="valTheta1" class="text-lg font-black text-amber-600 font-mono">0°</span>
+            </div>
+            <input type="range" id="sliderTheta1" min="0" max="360" value="0" class="w-full mb-3" oninput="updateTab1Angle(this.value)">
+            <div class="grid grid-cols-4 gap-1.5">
+              <button onclick="updateTab1Angle(0)" class="py-1.5 rounded-lg text-xs font-bold bg-warmbg border border-warmborder hover:bg-amber-100 transition cursor-pointer">0° 垂直</button>
+              <button onclick="updateTab1Angle(45)" class="py-1.5 rounded-lg text-xs font-bold bg-warmbg border border-warmborder hover:bg-amber-100 transition cursor-pointer">45° 斜向</button>
+              <button onclick="updateTab1Angle(90)" class="py-1.5 rounded-lg text-xs font-bold bg-warmbg border border-warmborder hover:bg-amber-100 transition cursor-pointer">90° 水平</button>
+              <button onclick="updateTab1Angle(135)" class="py-1.5 rounded-lg text-xs font-bold bg-warmbg border border-warmborder hover:bg-amber-100 transition cursor-pointer">135°</button>
+            </div>
+          </div>
+
+          <!-- 光束截面視角（電場分解示意） -->
+          <div class="bg-white rounded-2xl border border-warmborder p-4 shadow-sm">
+            <h3 class="text-sm font-bold text-warmtext mb-2">光束截面視角（電場向量過濾）</h3>
+            <div class="bg-opticbg rounded-xl overflow-hidden h-[175px] w-full">
+              <canvas id="canvas1Cross" class="w-full h-full block"></canvas>
+            </div>
+            <p class="text-xs text-slate-500 mt-2">虛線為偏振片透光軸；多方向電場投影至透光軸後，平均能量保留 50%。</p>
+          </div>
+
+          <!-- 光強度數值儀表 -->
+          <div class="bg-white rounded-2xl border border-warmborder p-4 shadow-sm">
+            <h3 class="text-sm font-bold text-warmtext mb-3">光強度偵測儀表</h3>
+            <div class="space-y-3">
+              <div>
+                <div class="flex justify-between text-xs font-bold mb-1">
+                  <span class="text-slate-600">入射自然光強 (I₀)</span>
+                  <span class="font-mono text-indigo-600">100.0%</span>
+                </div>
+                <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="h-full bg-indigo-500 rounded-full" style="width: 100%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-xs font-bold mb-1">
+                  <span class="text-slate-600">穿透偏振光強 (I₁)</span>
+                  <span class="font-mono text-teal-600">50.0% (恆定)</span>
+                </div>
+                <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="h-full bg-teal-500 rounded-full" style="width: 50%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 分頁 2：多片偏振片與馬呂斯定律 ==================== -->
+    <section id="tab2" class="tab-panel">
+      <!-- 模式切換列 -->
+      <div class="bg-white rounded-2xl border border-warmborder p-3 mb-4 shadow-sm flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <button onclick="setTab2Mode('two')" id="btnMode2" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer">雙片偏振片（馬呂斯定律）</button>
+          <button onclick="setTab2Mode('three')" id="btnMode3" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer">三片偏振片悖論（中間插片）</button>
+        </div>
+        <div class="flex items-center gap-1.5 flex-wrap" id="tab2Presets">
+          <!-- 由 JS 動態生成對應預設按鈕 -->
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- 左側 3D 光路模擬 -->
+        <div class="lg:col-span-7 flex flex-col gap-4">
+          <div class="bg-white rounded-2xl border border-warmborder shadow-sm overflow-hidden">
+            <div class="px-4 py-2 border-b border-warmborder flex items-center justify-between bg-warmbg/50">
+              <span class="text-xs font-bold text-slate-600">3D 光路模擬（拖曳可旋轉視角）</span>
+              <div class="flex gap-1.5">
+                <button onclick="togglePlay()" class="play-btn px-2.5 py-1 rounded-lg text-xs font-bold bg-indigo-600 text-white hover:bg-indigo-700 transition cursor-pointer">⏸ 暫停</button>
+                <button onclick="toggleSlowMo()" class="slow-btn px-2.5 py-1 rounded-lg text-xs font-medium bg-white border border-warmborder hover:bg-slate-50 transition cursor-pointer">🐢 慢動作</button>
+              </div>
+            </div>
+            <div class="relative bg-opticbg w-full h-[300px] sm:h-[360px]">
+              <canvas id="canvas2" class="interactive-canvas w-full h-full block"></canvas>
+            </div>
+          </div>
+
+          <!-- 角度控制滑桿卡片 -->
+          <div class="bg-white rounded-2xl border border-warmborder p-4 shadow-sm space-y-3.5">
+            <!-- P1 -->
+            <div>
+              <div class="flex justify-between text-xs sm:text-sm font-bold mb-1">
+                <span class="text-amber-700">起偏片 P₁ 角度 (θ₁)</span>
+                <span id="val2P1" class="font-mono text-amber-600">0°</span>
+              </div>
+              <input type="range" id="slider2P1" min="0" max="180" value="0" class="w-full" oninput="updateTab2()">
+            </div>
+            <!-- P_mid (三片模式顯示) -->
+            <div id="box2Pmid" class="hidden p-3 rounded-xl bg-teal-50/70 border border-teal-200">
+              <div class="flex justify-between text-xs sm:text-sm font-bold mb-1">
+                <span class="text-teal-800">中間插入片 P_mid 角度 (θ_m)</span>
+                <span id="val2Pmid" class="font-mono text-teal-700">45°</span>
+              </div>
+              <input type="range" id="slider2Pmid" min="0" max="180" value="45" class="w-full teal-slider" oninput="updateTab2()">
+            </div>
+            <!-- P2 -->
+            <div>
+              <div class="flex justify-between text-xs sm:text-sm font-bold mb-1">
+                <span class="text-indigo-700">檢偏片 P₂ 角度 (θ₂)</span>
+                <span id="val2P2" class="font-mono text-indigo-600">45°</span>
+              </div>
+              <input type="range" id="slider2P2" min="0" max="180" value="45" class="w-full indigo-slider" oninput="updateTab2()">
+            </div>
+          </div>
+        </div>
+
+        <!-- 右側數據、曲線與計算解析 -->
+        <div class="lg:col-span-5 flex flex-col gap-4">
+          <!-- 雙片模式面板：向量分解 + 馬呂斯定律曲線 -->
+          <div id="panelTwoPolarizer" class="space-y-4">
+            <div class="bg-white rounded-2xl border border-warmborder p-4 shadow-sm">
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-sm font-bold text-warmtext">電場振幅投影與透射強度</h3>
+                <span id="badgeDeltaTheta" class="text-xs font-mono font-bold px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700">Δθ = 45°</span>
+              </div>
+              <div class="grid grid-cols-2 gap-3 items-center">
+                <div class="bg-opticbg rounded-xl h-[135px] overflow-hidden">
+                  <canvas id="canvas2Vec" class="w-full h-full block"></canvas>
+                </div>
+                <div class="space-y-2 text-xs">
+                  <div class="p-2.5 rounded-xl bg-warmbg border border-warmborder">
+                    <div class="text-slate-500">電場振幅投影</div>
+                    <div class="font-mono font-bold text-sm text-warmtext mt-0.5">E₂ = E₁ cos(Δθ)</div>
+                    <div id="valE2Ratio" class="font-mono text-amber-700 font-bold">≈ 0.71 E₁</div>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-teal-50 border border-teal-200">
+                    <div class="text-teal-800">透射光強 (相對於 I₁)</div>
+                    <div id="valI2Out" class="font-mono font-black text-lg text-teal-700">50.0%</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-warmborder p-4 shadow-sm">
+              <h3 class="text-sm font-bold text-warmtext mb-2">馬呂斯定律曲線：I = I₁ cos²(Δθ)</h3>
+              <div class="bg-slate-50 rounded-xl border border-slate-200 h-[170px] overflow-hidden">
+                <canvas id="canvas2Graph" class="w-full h-full block"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- 三片模式面板：逐步投影計算 -->
+          <div id="panelThreePolarizer" class="hidden space-y-4">
+            <div class="bg-white rounded-2xl border border-warmborder p-4 shadow-sm">
+              <h3 class="text-sm font-bold text-teal-800 mb-3">✨ 為什麼多加一片反而變亮？逐步計算</h3>
+              <div class="space-y-2.5 text-xs sm:text-sm">
+                <div class="p-3 rounded-xl bg-amber-50 border border-amber-200">
+                  <div class="font-bold text-amber-800">步驟 1：通過起偏片 P₁ (θ₁ = <span id="calc3T1">0</span>°)</div>
+                  <div class="text-slate-600 mt-0.5">自然光變為線性偏振光，強度設為 <span class="font-mono font-bold">I₁ = 100%</span>（即 I₀ 的 50%）。</div>
+                </div>
+                <div class="p-3 rounded-xl bg-teal-50 border border-teal-200">
+                  <div class="font-bold text-teal-800">步驟 2：投影至中間片 P_mid (θ_m = <span id="calc3Tm">45</span>°)</div>
+                  <div class="font-mono text-xs text-slate-700 mt-1">
+                    I_mid = I₁ · cos²(<span id="calc3D1">45</span>°) = <span id="calc3Imid" class="font-black text-teal-700 text-sm">50.0%</span> I₁
+                  </div>
+                  <div class="text-[11px] text-teal-700 mt-0.5">關鍵：光的偏振方向被「重新導向」至 θ_m！</div>
+                </div>
+                <div class="p-3 rounded-xl bg-indigo-50 border border-indigo-200">
+                  <div class="font-bold text-indigo-800">步驟 3：投影至檢偏片 P₂ (θ₂ = <span id="calc3T2">90</span>°)</div>
+                  <div class="font-mono text-xs text-slate-700 mt-1">
+                    I_out = I_mid · cos²(<span id="calc3D2">45</span>°) = <span id="calc3Iout" class="font-black text-indigo-700 text-base">25.0%</span> I₁
+                  </div>
+                  <div class="text-[11px] text-slate-500 mt-0.5">（相當於原始自然光 I₀ 的 <span id="calc3Iout0" class="font-mono font-bold">12.5%</span>）</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 核心結論卡片 -->
+          <div class="conclusion-card relative bg-white rounded-2xl border border-warmborder p-4 shadow-sm overflow-hidden" data-id="c2">
+            <h3 class="text-sm font-bold text-indigo-700 mb-1.5">📌 核心結論與公式</h3>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              <b>馬呂斯定律</b>：<span class="font-mono font-bold text-indigo-700">I = I₁ cos²(Δθ)</span>。當兩片偏振片正交（Δθ = 90°）時完全消光；但在中間插入第三片 45° 偏振片後，因為偏振片會「篩選並改變」透射光的電場方向，使光線重新獲得平行於 P₂ 的分量，最終透出 <b>25% I₁</b> 的亮光！
+            </p>
+            <div class="conclusion-mask hidden absolute inset-0 bg-indigo-50/95 backdrop-blur-sm flex flex-col items-center justify-center p-4 text-center cursor-pointer" onclick="revealConclusion(this)">
+              <span class="text-2xl mb-1">💡</span>
+              <p class="font-bold text-indigo-900 text-sm">課堂提問：兩片正交全黑時，中間多插一片 45° 偏振片會更暗還是變亮？</p>
+              <span class="mt-2 px-3 py-1 rounded-full bg-indigo-600 text-white text-xs font-bold shadow-sm">點擊揭曉核心結論</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 分頁 3：實驗揭密！透明膠帶孔雀變色魔術 ==================== -->
+    <section id="tab3" class="tab-panel">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- 左側：平板 LCD + 透明膠帶孔雀 + 可拖動旋轉圓形偏振片 -->
+        <div class="lg:col-span-7 flex flex-col gap-3">
+          <div class="bg-white rounded-2xl border border-warmborder shadow-sm overflow-hidden">
+            <div class="px-4 py-2.5 border-b border-warmborder flex flex-wrap items-center justify-between gap-2 bg-warmbg/50">
+              <div class="text-xs sm:text-sm font-bold text-warmtext">
+                🦚 拖曳移動偏振片 · 拖曳手把或滑桿旋轉 · 點擊羽毛可增加膠帶層數
+              </div>
+              <button onclick="toggleTabletPower()" id="btnTabletPower" class="px-3 py-1 rounded-lg text-xs font-bold bg-teal-600 text-white hover:bg-teal-700 transition cursor-pointer">
+                ⚡ 螢幕電源：開啟
+              </button>
+            </div>
+            <div class="relative bg-slate-900 w-full h-[390px] sm:h-[450px]">
+              <canvas id="canvas3" class="interactive-canvas w-full h-full block"></canvas>
+            </div>
+            <!-- 旋轉角度與快捷預設 -->
+            <div class="p-4 bg-white border-t border-warmborder space-y-3">
+              <div>
+                <div class="flex justify-between text-xs sm:text-sm font-bold mb-1">
+                  <span class="text-warmtext">手持圓形偏振片旋轉角度 (β)</span>
+                  <span id="val3Beta" class="font-mono text-amber-600 text-base">90° (與螢幕正交)</span>
+                </div>
+                <input type="range" id="slider3Beta" min="0" max="180" value="90" class="w-full" oninput="updateTab3Beta(this.value)">
+              </div>
+              <div class="grid grid-cols-3 gap-2">
+                <button onclick="updateTab3Beta(90)" class="py-2 px-2 rounded-xl text-xs font-bold bg-slate-800 text-white hover:bg-slate-700 transition cursor-pointer">正交 90°（暗背景發光）</button>
+                <button onclick="updateTab3Beta(45)" class="py-2 px-2 rounded-xl text-xs font-bold bg-amber-100 text-amber-900 border border-amber-300 hover:bg-amber-200 transition cursor-pointer">45° 過渡態</button>
+                <button onclick="updateTab3Beta(0)" class="py-2 px-2 rounded-xl text-xs font-bold bg-teal-100 text-teal-900 border border-teal-300 hover:bg-teal-200 transition cursor-pointer">平行 0°（亮背景互補色）</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右側：色偏振微觀原理解析面板 -->
+        <div class="lg:col-span-5 flex flex-col gap-4">
+          <div class="bg-white rounded-2xl border border-warmborder p-4 shadow-sm space-y-3.5">
+            <div class="flex items-center justify-between">
+              <h3 class="text-sm font-bold text-warmtext">🔬 選中羽毛之雙折射光譜分析</h3>
+              <span id="selFeatherBadge" class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">愛心羽毛 #1</span>
+            </div>
+
+            <!-- 變因控制：調整層數 -->
+            <div class="p-3 rounded-xl bg-warmbg border border-warmborder space-y-2">
+              <div class="flex justify-between items-center text-xs">
+                <span class="font-bold text-slate-600">膠帶貼附層數（變因控制）</span>
+                <span class="font-mono text-slate-500">光程差 Γ = <b id="val3Gamma" class="text-indigo-700">500 nm</b></span>
+              </div>
+              <div class="grid grid-cols-5 gap-1.5" id="layerBtns">
+                <button onclick="setSelectedLayers(1)" class="layer-btn py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer">1層</button>
+                <button onclick="setSelectedLayers(2)" class="layer-btn py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer">2層</button>
+                <button onclick="setSelectedLayers(3)" class="layer-btn py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer">3層</button>
+                <button onclick="setSelectedLayers(4)" class="layer-btn py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer">4層</button>
+                <button onclick="setSelectedLayers(5)" class="layer-btn py-1.5 rounded-lg text-xs font-bold border transition cursor-pointer">5層</button>
+              </div>
+              <div class="text-[11px] text-slate-500">貼附角度 α = <span id="val3Alpha" class="font-mono font-bold">45°</span>（層數越多，厚度 d 越厚，相位延遲越大）</div>
+            </div>
+
+            <!-- RGB 透射率長條圖與混色預覽 -->
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between text-xs font-bold text-slate-600">
+                <span>三原色光穿透率 T(λ)</span>
+                <div class="flex items-center gap-1.5">
+                  <span>混色結果：</span>
+                  <span id="colorPreviewSwatch" class="inline-block w-6 h-6 rounded-lg border border-slate-300 shadow-inner"></span>
+                </div>
+              </div>
+              <!-- R -->
+              <div>
+                <div class="flex justify-between text-xs font-mono mb-0.5">
+                  <span class="text-rose-600 font-bold">紅光 R (650 nm)</span>
+                  <span id="val3TR">0%</span>
+                </div>
+                <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
+                  <div id="bar3TR" class="h-full bg-rose-500 transition-all duration-150" style="width: 50%"></div>
+                </div>
+              </div>
+              <!-- G -->
+              <div>
+                <div class="flex justify-between text-xs font-mono mb-0.5">
+                  <span class="text-emerald-600 font-bold">綠光 G (532 nm)</span>
+                  <span id="val3TG">0%</span>
+                </div>
+                <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
+                  <div id="bar3TG" class="h-full bg-emerald-500 transition-all duration-150" style="width: 50%"></div>
+                </div>
+              </div>
+              <!-- B -->
+              <div>
+                <div class="flex justify-between text-xs font-mono mb-0.5">
+                  <span class="text-blue-600 font-bold">藍光 B (460 nm)</span>
+                  <span id="val3TB">0%</span>
+                </div>
+                <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
+                  <div id="bar3TB" class="h-full bg-blue-500 transition-all duration-150" style="width: 50%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 核心結論卡片 -->
+          <div class="conclusion-card relative bg-white rounded-2xl border border-warmborder p-4 shadow-sm overflow-hidden" data-id="c3">
+            <h3 class="text-sm font-bold text-teal-700 mb-1.5">📌 魔術原理揭密：色偏振（雙折射）</h3>
+            <ul class="text-xs sm:text-sm text-slate-700 space-y-1.5 list-disc pl-5 leading-relaxed">
+              <li><b>LCD 螢幕本身就是起偏振片</b>：它發出的是線性偏振白光（關機後就沒有偏振光，膠帶變回無色）。</li>
+              <li><b>透明膠帶具有雙折射性</b>：光線進入拉伸過的高分子膠帶後會拆成「快軸」與「慢軸」兩道光，因折射率不同產生<b>相位差 δ(λ) = 2π·Δn·d / λ</b>。</li>
+              <li><b>不同波長轉動程度不同</b>：經手持檢偏片篩選後，某些色光被抵消、某些保留，因此呈現繽紛色彩；轉動 90° 時，原本被擋住的光改為通過，顏色精準翻轉成<b>互補色</b>！</li>
+            </ul>
+            <div class="conclusion-mask hidden absolute inset-0 bg-teal-50/95 backdrop-blur-sm flex flex-col items-center justify-center p-4 text-center cursor-pointer" onclick="revealConclusion(this)">
+              <span class="text-2xl mb-1">🌈</span>
+              <p class="font-bold text-teal-900 text-sm">課堂提問：透明膠帶本身沒有顏色，為什麼在平板上用偏振片看會變色，而且轉 90° 變互補色？</p>
+              <span class="mt-2 px-3 py-1 rounded-full bg-teal-600 text-white text-xs font-bold shadow-sm">點擊揭曉核心結論</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 分頁 4：生活中的偏振片與隨堂測驗 ==================== -->
+    <section id="tab4" class="tab-panel">
+      <!-- 生活應用小實驗 -->
+      <div class="bg-white rounded-2xl border border-warmborder shadow-sm overflow-hidden mb-6">
+        <div class="p-3 border-b border-warmborder bg-warmbg/60 flex flex-wrap gap-2">
+          <button onclick="setAppTab(1)" id="appBtn1" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer">🕶️ 1. 偏光太陽眼鏡除眩光</button>
+          <button onclick="setAppTab(2)" id="appBtn2" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer">📱 2. LCD 液晶螢幕顯像</button>
+          <button onclick="setAppTab(3)" id="appBtn3" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer">📏 3. 塑膠尺應力分析</button>
+        </div>
+
+        <div class="p-4 grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+          <div class="lg:col-span-7 bg-opticbg rounded-2xl overflow-hidden h-[260px] sm:h-[300px]">
+            <canvas id="canvas4" class="interactive-canvas w-full h-full block"></canvas>
+          </div>
+
+          <div class="lg:col-span-5 space-y-4">
+            <!-- 應用 1 控制 -->
+            <div id="appCtrl1" class="space-y-3">
+              <h3 class="text-base font-bold text-warmtext">偏光太陽眼鏡如何消除水面眩光？</h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                陽光斜射到水平湖面反射後，會變成強烈的<b>水平偏振眩光</b>，遮住水底的魚。將偏光鏡片的透光軸轉至<b>垂直 (90°)</b>，就能完美濾除水平眩光！
+              </p>
+              <div class="p-3 rounded-xl bg-warmbg border border-warmborder">
+                <div class="flex justify-between text-xs font-bold mb-1">
+                  <span>偏光鏡片透光軸角度</span>
+                  <span id="val4Sunglass" class="font-mono text-amber-600">0° (水平，眩光強烈)</span>
+                </div>
+                <input type="range" id="slider4Sunglass" min="0" max="90" value="0" class="w-full" oninput="updateApp4()">
+              </div>
+            </div>
+
+            <!-- 應用 2 控制 -->
+            <div id="appCtrl2" class="hidden space-y-3">
+              <h3 class="text-base font-bold text-warmtext">LCD 液晶螢幕單一像素如何控制亮暗？</h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                LCD 內部有兩片<b>互相垂直（正交）</b>的偏振片，中間夾著液晶分子。透過電壓控制液晶是否將偏振方向扭轉 90°，就能決定該像素發亮或變暗。
+              </p>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="setLcdVoltage(0)" id="btnLcd0" class="py-2.5 px-3 rounded-xl text-xs font-bold border transition cursor-pointer">⚡ 0V 未加電<br><span class="font-normal opacity-80">液晶扭轉 90° → 亮</span></button>
+                <button onclick="setLcdVoltage(5)" id="btnLcd5" class="py-2.5 px-3 rounded-xl text-xs font-bold border transition cursor-pointer">🔋 5V 通電<br><span class="font-normal opacity-80">液晶拉直 → 暗</span></button>
+              </div>
+            </div>
+
+            <!-- 應用 3 控制 -->
+            <div id="appCtrl3" class="hidden space-y-3">
+              <h3 class="text-base font-bold text-warmtext">光彈性：透明塑膠尺的應力分析</h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                透明塑膠原本不具雙折射，但受力彎折時內部分子排列改變，會在應力集中處產生<b>應力雙折射</b>。夾在正交偏振片間就能看見彩色應力條紋，常用於工程結構檢測！
+              </p>
+              <div class="p-3 rounded-xl bg-warmbg border border-warmborder">
+                <div class="flex justify-between text-xs font-bold mb-1">
+                  <span>施力彎折程度</span>
+                  <span id="val4Stress" class="font-mono text-indigo-600">60%</span>
+                </div>
+                <input type="range" id="slider4Stress" min="0" max="100" value="60" class="w-full indigo-slider" oninput="updateApp4()">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 隨堂互動小測驗 -->
+      <div class="bg-white rounded-2xl border border-warmborder p-4 sm:p-5 shadow-sm">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="text-base sm:text-lg font-bold text-warmtext flex items-center gap-2">
+            <span>📝 隨堂觀念互動小測驗</span>
+          </h2>
+          <button onclick="resetQuiz()" class="text-xs font-bold text-slate-500 hover:text-amber-600 transition cursor-pointer">↺ 重新作答</button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4" id="quizContainer">
+          <!-- 題目由 JS 渲染 -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // =========================================================================
+    // 全域狀態管理
+    // =========================================================================
+    const state = {
+      activeTab: 1,
+      isPlaying: true,
+      isSlowMo: false,
+      quizMode: false,
+      time: 0,
+
+      // Tab 1 狀態
+      t1: {
+        theta1: 0,
+        fenceMode: false,
+        yaw: -0.55,
+        pitch: 0.28,
+        dragging: false,
+        lastX: 0,
+        lastY: 0,
+      },
+
+      // Tab 2 狀態
+      t2: {
+        mode: 'two', // 'two' | 'three'
+        p1: 0,
+        pmid: 45,
+        p2: 45,
+        yaw: -0.5,
+        pitch: 0.25,
+        dragging: false,
+        lastX: 0,
+        lastY: 0,
+      },
+
+      // Tab 3 狀態（透明膠帶孔雀）
+      t3: {
+        powerOn: true,
+        beta: 90, // 手持偏振片角度 (度)
+        polX: 0.5, // 相對畫布寬度比例 (0~1)
+        polY: 0.54, // 相對畫布高度比例 (0~1)
+        polR: 110, // 圓形偏振片半徑 (px)
+        dragMode: null, // 'move' | 'rotate' | null
+        selectedFeather: 0,
+        feathers: [
+          { id: 0, name: '愛心羽毛 #1', shape: 'heart',   dx: -55, dy: -45, size: 28, layers: 2, alpha: 45 },
+          { id: 1, name: '星星羽毛 #2', shape: 'star',    dx:  52, dy:  15, size: 30, layers: 2, alpha: 40 },
+          { id: 2, name: '菱形羽毛 #3', shape: 'diamond', dx: -68, dy:  18, size: 28, layers: 1, alpha: 45 },
+          { id: 3, name: '愛心羽毛 #4', shape: 'heart',   dx:  10, dy: -70, size: 26, layers: 3, alpha: 45 },
+          { id: 4, name: '菱形羽毛 #5', shape: 'diamond', dx:  55, dy: -42, size: 26, layers: 4, alpha: 50 },
+          { id: 5, name: '星星羽毛 #6', shape: 'star',    dx: -35, dy:  52, size: 24, layers: 3, alpha: 35 },
+        ]
+      },
+
+      // Tab 4 狀態
+      t4: {
+        appTab: 1, // 1: 太陽眼鏡, 2: LCD, 3: 應力尺
+        sunglassAngle: 0,
+        lcdVoltage: 0,
+        stressLevel: 60,
+      }
+    };
+
+    const DEG = Math.PI / 180;
+
+    // =========================================================================
+    // 工具函式：高解析度 Canvas 調整
+    // =========================================================================
+    function fitCanvas(canvas) {
+      const rect = canvas.getBoundingClientRect();
+      if (rect.width === 0 || rect.height === 0) return { w: 0, h: 0 };
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const targetW = Math.round(rect.width * dpr);
+      const targetH = Math.round(rect.height * dpr);
+      if (canvas.width !== targetW || canvas.height !== targetH) {
+        canvas.width = targetW;
+        canvas.height = targetH;
+      }
+      const ctx = canvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      return { w: rect.width, h: rect.height, ctx };
+    }
+
+    // =========================================================================
+    // 導覽與快捷鍵
+    // =========================================================================
+    function switchTab(n) {
+      state.activeTab = n;
+      for (let i = 1; i <= 4; i++) {
+        const panel = document.getElementById(`tab${i}`);
+        const btn = document.getElementById(`tabBtn${i}`);
+        if (i === n) {
+          panel.classList.add('active');
+          btn.className = 'tab-btn px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 border bg-amber-600 text-white border-amber-700 shadow-sm cursor-pointer';
+        } else {
+          panel.classList.remove('active');
+          btn.className = 'tab-btn px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5 border bg-warmbg text-slate-600 border-warmborder hover:bg-amber-50 cursor-pointer';
+        }
+      }
+      if (n === 2) updateTab2();
+      if (n === 3) updateTab3UI();
+    }
+
+    function togglePlay() {
+      state.isPlaying = !state.isPlaying;
+      document.querySelectorAll('.play-btn').forEach(b => {
+        b.textContent = state.isPlaying ? '⏸ 暫停' : '▶ 播放';
+      });
+    }
+
+    function toggleSlowMo() {
+      state.isSlowMo = !state.isSlowMo;
+      document.querySelectorAll('.slow-btn').forEach(b => {
+        b.classList.toggle('bg-amber-100', state.isSlowMo);
+        b.classList.toggle('border-amber-400', state.isSlowMo);
+        b.classList.toggle('text-amber-800', state.isSlowMo);
+      });
+    }
+
+    function toggleQuizMode() {
+      state.quizMode = !state.quizMode;
+      const dot = document.getElementById('quizModeDot');
+      const label = document.getElementById('quizModeLabel');
+      dot.className = state.quizMode ? 'w-2.5 h-2.5 rounded-full bg-amber-500' : 'w-2.5 h-2.5 rounded-full bg-slate-300';
+      label.textContent = state.quizMode ? '開' : '關';
+      label.className = state.quizMode
+        ? 'text-[11px] px-1.5 py-0.5 rounded bg-amber-500 text-white font-bold'
+        : 'text-[11px] px-1.5 py-0.5 rounded bg-slate-200 text-slate-600';
+
+      document.querySelectorAll('.conclusion-mask').forEach(mask => {
+        if (state.quizMode) {
+          mask.classList.remove('hidden');
+        } else {
+          mask.classList.add('hidden');
+        }
+      });
+    }
+
+    function revealConclusion(maskEl) {
+      maskEl.classList.add('hidden');
+    }
+
+    window.addEventListener('keydown', (e) => {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (e.key >= '1' && e.key <= '4') switchTab(Number(e.key));
+      else if (e.code === 'Space') { e.preventDefault(); togglePlay(); }
+      else if (e.key === 'h' || e.key === 'H') toggleQuizMode();
+    });
+
+    // =========================================================================
+    // 簡易 3D 透視投影引擎（用於 Tab 1 與 Tab 2）
+    // =========================================================================
+    function project3D(x, y, z, yaw, pitch, cx, cy, scale) {
+      // 繞 Y 軸旋轉 (yaw)
+      const cosY = Math.cos(yaw), sinY = Math.sin(yaw);
+      const x1 = x * cosY - z * sinY;
+      const z1 = x * sinY + z * cosY;
+      // 繞 X 軸旋轉 (pitch)
+      const cosP = Math.cos(pitch), sinP = Math.sin(pitch);
+      const y2 = y * cosP - z1 * sinP;
+      const z2 = y * sinP + z1 * cosP;
+
+      const fov = 720;
+      const dist = fov + z2;
+      const factor = fov / Math.max(120, dist);
+      return {
+        x: cx + x1 * factor * scale,
+        y: cy - y2 * factor * scale,
+        scale: factor * scale,
+        depth: z2
+      };
+    }
+
+    // 繪製 3D 偏振片圓盤（含柵欄紋理與透光軸箭頭）
+    function drawPolarizer3D(ctx, zPos, angleDeg, radius, color, label, yaw, pitch, cx, cy, sc, isFence = false) {
+      const ang = angleDeg * DEG;
+      const steps = 40;
+      ctx.save();
+
+      // 圓盤半透明底
+      ctx.beginPath();
+      for (let i = 0; i <= steps; i++) {
+        const a = (i / steps) * Math.PI * 2;
+        const px = Math.sin(a) * radius;
+        const py = Math.cos(a) * radius;
+        const p = project3D(zPos, py, px, yaw, pitch, cx, cy, sc);
+        if (i === 0) ctx.moveTo(p.x, p.y);
+        else ctx.lineTo(p.x, p.y);
+      }
+      ctx.closePath();
+      ctx.fillStyle = isFence ? 'rgba(180, 120, 60, 0.25)' : 'rgba(148, 163, 184, 0.18)';
+      ctx.fill();
+      ctx.lineWidth = 2.5;
+      ctx.strokeStyle = isFence ? '#D97706' : color;
+      ctx.stroke();
+
+      // 柵欄紋理（平行於透光軸）
+      const lineCount = isFence ? 7 : 11;
+      for (let i = -lineCount; i <= lineCount; i++) {
+        const offset = (i / (lineCount + 1)) * radius;
+        const halfLen = Math.sqrt(Math.max(0, radius * radius - offset * offset));
+        // 透光軸方向單位向量 (sin(ang), cos(ang)) -> 0° 為垂直 Y 軸
+        const ux = Math.sin(ang), uy = Math.cos(ang);
+        const nx = Math.cos(ang), ny = -Math.sin(ang);
+        const x1 = nx * offset - ux * halfLen, y1 = ny * offset - uy * halfLen;
+        const x2 = nx * offset + ux * halfLen, y2 = ny * offset + uy * halfLen;
+        const p1 = project3D(zPos, y1, x1, yaw, pitch, cx, cy, sc);
+        const p2 = project3D(zPos, y2, x2, yaw, pitch, cx, cy, sc);
+
+        ctx.beginPath();
+        ctx.moveTo(p1.x, p1.y);
+        ctx.lineTo(p2.x, p2.y);
+        ctx.lineWidth = isFence ? 3.5 : 1;
+        ctx.strokeStyle = isFence ? 'rgba(217, 119, 6, 0.7)' : 'rgba(226, 232, 240, 0.35)';
+        ctx.stroke();
+      }
+
+      // 透光軸雙向指示箭頭
+      const ax1 = -Math.sin(ang) * (radius + 14), ay1 = -Math.cos(ang) * (radius + 14);
+      const ax2 =  Math.sin(ang) * (radius + 14), ay2 =  Math.cos(ang) * (radius + 14);
+      const pa1 = project3D(zPos, ay1, ax1, yaw, pitch, cx, cy, sc);
+      const pa2 = project3D(zPos, ay2, ax2, yaw, pitch, cx, cy, sc);
+      ctx.beginPath();
+      ctx.moveTo(pa1.x, pa1.y);
+      ctx.lineTo(pa2.x, pa2.y);
+      ctx.lineWidth = 2.5;
+      ctx.strokeStyle = color;
+      ctx.stroke();
+
+      // 標籤
+      const ptLabel = project3D(zPos, -radius - 26, 0, yaw, pitch, cx, cy, sc);
+      ctx.fillStyle = '#F8FAFC';
+      ctx.font = 'bold 12px "Noto Sans TC", sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText(label, ptLabel.x, ptLabel.y);
+      ctx.restore();
+    }
+
+    // 繪製 3D 橫波
+    function drawWave3D(ctx, zStart, zEnd, angleDeg, amplitude, color, phase, yaw, pitch, cx, cy, sc, drawVectors = true) {
+      if (amplitude < 1) return;
+      const ang = angleDeg * DEG;
+      const ux = Math.sin(ang), uy = Math.cos(ang);
+      const steps = 60;
+      const k = 0.055; // 波數
+
+      ctx.save();
+      ctx.beginPath();
+      for (let i = 0; i <= steps; i++) {
+        const z = zStart + (zEnd - zStart) * (i / steps);
+        const val = Math.sin(z * k - phase) * amplitude;
+        const p = project3D(z, uy * val, ux * val, yaw, pitch, cx, cy, sc);
+        if (i === 0) ctx.moveTo(p.x, p.y);
+        else ctx.lineTo(p.x, p.y);
+      }
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 2.4;
+      ctx.stroke();
+
+      // 電場向量箭頭
+      if (drawVectors) {
+        ctx.lineWidth = 1.2;
+        ctx.globalAlpha = 0.7;
+        for (let i = 2; i < steps; i += 4) {
+          const z = zStart + (zEnd - zStart) * (i / steps);
+          const val = Math.sin(z * k - phase) * amplitude;
+          const p0 = project3D(z, 0, 0, yaw, pitch, cx, cy, sc);
+          const p1 = project3D(z, uy * val, ux * val, yaw, pitch, cx, cy, sc);
+          ctx.beginPath();
+          ctx.moveTo(p0.x, p0.y);
+          ctx.lineTo(p1.x, p1.y);
+          ctx.stroke();
+        }
+      }
+      ctx.restore();
+    }
+
+    // 繪製偵測螢幕
+    function drawScreen3D(ctx, zPos, radius, brightness, yaw, pitch, cx, cy, sc) {
+      const steps = 36;
+      ctx.save();
+      ctx.beginPath();
+      for (let i = 0; i <= steps; i++) {
+        const a = (i / steps) * Math.PI * 2;
+        const p = project3D(zPos, Math.cos(a) * radius, Math.sin(a) * radius, yaw, pitch, cx, cy, sc);
+        if (i === 0) ctx.moveTo(p.x, p.y);
+        else ctx.lineTo(p.x, p.y);
+      }
+      ctx.closePath();
+      const b = Math.max(0, Math.min(1, brightness));
+      const lum = Math.round(18 + b * 235);
+      ctx.fillStyle = `rgb(${lum}, ${Math.round(lum * 0.96)}, ${Math.round(lum * 0.85)})`;
+      ctx.fill();
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = '#64748B';
+      ctx.stroke();
+
+      const ptLabel = project3D(zPos, -radius - 24, 0, yaw, pitch, cx, cy, sc);
+      ctx.fillStyle = '#CBD5E1';
+      ctx.font = 'bold 12px "Noto Sans TC", sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText(`偵測屏 (${Math.round(b * 100)}%)`, ptLabel.x, ptLabel.y);
+      ctx.restore();
+    }
+
+    // =========================================================================
+    // Tab 1 互動與繪圖
+    // =========================================================================
+    function updateTab1Angle(val) {
+      state.t1.theta1 = Number(val);
+      document.getElementById('sliderTheta1').value = state.t1.theta1;
+      document.getElementById('valTheta1').textContent = `${state.t1.theta1}°`;
+    }
+
+    function setCam1(preset) {
+      if (preset === 'iso') { state.t1.yaw = -0.55; state.t1.pitch = 0.28; }
+      else if (preset === 'front') { state.t1.yaw = -1.55; state.t1.pitch = 0.0; }
+      else if (preset === 'top') { state.t1.yaw = 0.0; state.t1.pitch = 1.35; }
+    }
+
+    function toggleFenceAnalogy() {
+      state.t1.fenceMode = !state.t1.fenceMode;
+      const btn = document.getElementById('btnFence');
+      const badge = document.getElementById('fenceBadge');
+      btn.textContent = state.t1.fenceMode ? '🪵 柵欄與繩波類比：開' : '🪵 柵欄與繩波類比：關';
+      badge.classList.toggle('hidden', !state.t1.fenceMode);
+    }
+
+    function renderTab1() {
+      const c1 = document.getElementById('canvas1');
+      const { w, h, ctx } = fitCanvas(c1);
+      if (!ctx) return;
+
+      ctx.clearRect(0, 0, w, h);
+      const cx = w * 0.5, cy = h * 0.52;
+      const sc = Math.min(w, h) / 360;
+      const { yaw, pitch, theta1, fenceMode } = state.t1;
+
+      // 光軸參考線
+      const pLeft = project3D(-220, 0, 0, yaw, pitch, cx, cy, sc);
+      const pRight = project3D(220, 0, 0, yaw, pitch, cx, cy, sc);
+      ctx.beginPath();
+      ctx.moveTo(pLeft.x, pLeft.y);
+      ctx.lineTo(pRight.x, pRight.y);
+      ctx.strokeStyle = 'rgba(148,163,184,0.35)';
+      ctx.setLineDash([5, 5]);
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // 左側光源
+      const pSrc = project3D(-210, 0, 0, yaw, pitch, cx, cy, sc);
+      const grad = ctx.createRadialGradient(pSrc.x, pSrc.y, 2, pSrc.x, pSrc.y, 26 * sc);
+      grad.addColorStop(0, '#FEF3C7');
+      grad.addColorStop(0.5, 'rgba(251, 191, 36, 0.7)');
+      grad.addColorStop(1, 'rgba(251, 191, 36, 0)');
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(pSrc.x, pSrc.y, 26 * sc, 0, Math.PI * 2);
+      ctx.fill();
+
+      // 自然光（8 個均勻方向）
+      const unpolColors = ['#F87171', '#FB923C', '#FACC15', '#4ADE80', '#2DD4BF', '#60A5FA', '#A78BFA', '#F472B6'];
+      for (let i = 0; i < 8; i++) {
+        drawWave3D(ctx, -200, 0, i * 22.5, 42, unpolColors[i], state.time + i * 0.4, yaw, pitch, cx, cy, sc, !fenceMode);
+      }
+
+      // 中間偏振片
+      drawPolarizer3D(ctx, 0, theta1, 68, '#F59E0B', `偏振片 (${theta1}°)`, yaw, pitch, cx, cy, sc, fenceMode);
+
+      // 通過後的線性偏振光
+      drawWave3D(ctx, 0, 200, theta1, 42, '#FBBF24', state.time, yaw, pitch, cx, cy, sc, true);
+
+      // 右側偵測屏 (恆為 50%)
+      drawScreen3D(ctx, 205, 52, 0.5, yaw, pitch, cx, cy, sc);
+
+      // 繪製光束截面視角
+      renderTab1Cross();
+    }
+
+    function renderTab1Cross() {
+      const c = document.getElementById('canvas1Cross');
+      const { w, h, ctx } = fitCanvas(c);
+      if (!ctx) return;
+      ctx.clearRect(0, 0, w, h);
+
+      const cx = w / 2, cy = h / 2, r = Math.min(w, h) * 0.38;
+      const ang = state.t1.theta1 * DEG;
+
+      // 圓框
+      ctx.beginPath();
+      ctx.arc(cx, cy, r, 0, Math.PI * 2);
+      ctx.strokeStyle = 'rgba(148,163,184,0.3)';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      // 入射多方向電場（淡色）
+      const unpolColors = ['#F87171', '#FB923C', '#FACC15', '#4ADE80', '#2DD4BF', '#60A5FA', '#A78BFA', '#F472B6'];
+      for (let i = 0; i < 8; i++) {
+        const a = i * 22.5 * DEG;
+        const amp = Math.sin(state.time + i * 0.4) * r * 0.85;
+        ctx.beginPath();
+        ctx.moveTo(cx - Math.sin(a) * amp, cy + Math.cos(a) * amp);
+        ctx.lineTo(cx + Math.sin(a) * amp, cy - Math.cos(a) * amp);
+        ctx.strokeStyle = unpolColors[i];
+        ctx.globalAlpha = 0.28;
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+      }
+      ctx.globalAlpha = 1;
+
+      // 透光軸虛線
+      ctx.beginPath();
+      ctx.setLineDash([4, 4]);
+      ctx.moveTo(cx - Math.sin(ang) * (r + 8), cy + Math.cos(ang) * (r + 8));
+      ctx.lineTo(cx + Math.sin(ang) * (r + 8), cy - Math.cos(ang) * (r + 8));
+      ctx.strokeStyle = '#94A3B8';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // 穿透後的線性偏振向量（亮琥珀色）
+      const outAmp = Math.sin(state.time) * r * 0.85;
+      ctx.beginPath();
+      ctx.moveTo(cx, cy);
+      ctx.lineTo(cx + Math.sin(ang) * outAmp, cy - Math.cos(ang) * outAmp);
+      ctx.strokeStyle = '#FBBF24';
+      ctx.lineWidth = 4;
+      ctx.lineCap = 'round';
+      ctx.stroke();
+    }
+
+    // =========================================================================
+    // Tab 2：多片偏振片與馬呂斯定律
+    // =========================================================================
+    function setTab2Mode(mode) {
+      state.t2.mode = mode;
+      const b2 = document.getElementById('btnMode2');
+      const b3 = document.getElementById('btnMode3');
+      const boxMid = document.getElementById('box2Pmid');
+      const panel2 = document.getElementById('panelTwoPolarizer');
+      const panel3 = document.getElementById('panelThreePolarizer');
+      const presets = document.getElementById('tab2Presets');
+
+      if (mode === 'two') {
+        b2.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 text-white shadow-sm cursor-pointer';
+        b3.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-warmbg text-slate-600 border border-warmborder hover:bg-slate-100 cursor-pointer';
+        boxMid.classList.add('hidden');
+        panel2.classList.remove('hidden');
+        panel3.classList.add('hidden');
+        presets.innerHTML = `
+          <button onclick="setTab2Preset(0,45,0)" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-amber-100 text-amber-800 hover:bg-amber-200 cursor-pointer">平行 0° (最亮)</button>
+          <button onclick="setTab2Preset(0,45,45)" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-teal-100 text-teal-800 hover:bg-teal-200 cursor-pointer">斜交 45° (50%)</button>
+          <button onclick="setTab2Preset(0,45,90)" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-slate-800 text-white hover:bg-slate-700 cursor-pointer">正交 90° (全黑)</button>
+        `;
+      } else {
+        b3.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-teal-600 text-white shadow-sm cursor-pointer';
+        b2.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-warmbg text-slate-600 border border-warmborder hover:bg-slate-100 cursor-pointer';
+        boxMid.classList.remove('hidden');
+        panel2.classList.add('hidden');
+        panel3.classList.remove('hidden');
+        setTab2Preset(0, 45, 90);
+        presets.innerHTML = `
+          <button onclick="setTab2Preset(0,45,90)" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-teal-100 text-teal-800 hover:bg-teal-200 cursor-pointer">✨ 經典悖論 (0° / 45° / 90°)</button>
+          <button onclick="setTab2Preset(0,0,90)" class="px-2.5 py-1.5 rounded-lg text-xs font-bold bg-slate-800 text-white hover:bg-slate-700 cursor-pointer">🌑 中間歸零 (0° / 0° / 90°)</button>
+        `;
+      }
+      updateTab2();
+    }
+
+    function setTab2Preset(p1, pmid, p2) {
+      document.getElementById('slider2P1').value = p1;
+      document.getElementById('slider2Pmid').value = pmid;
+      document.getElementById('slider2P2').value = p2;
+      updateTab2();
+    }
+
+    function updateTab2() {
+      state.t2.p1 = Number(document.getElementById('slider2P1').value);
+      state.t2.pmid = Number(document.getElementById('slider2Pmid').value);
+      state.t2.p2 = Number(document.getElementById('slider2P2').value);
+
+      document.getElementById('val2P1').textContent = `${state.t2.p1}°`;
+      document.getElementById('val2Pmid').textContent = `${state.t2.pmid}°`;
+      document.getElementById('val2P2').textContent = `${state.t2.p2}°`;
+
+      if (state.t2.mode === 'two') {
+        const dTheta = Math.abs(state.t2.p2 - state.t2.p1);
+        const cosVal = Math.cos(dTheta * DEG);
+        const iRatio = cosVal * cosVal;
+        document.getElementById('badgeDeltaTheta').textContent = `Δθ = ${dTheta}°`;
+        document.getElementById('valE2Ratio').textContent = `≈ ${Math.abs(cosVal).toFixed(2)} E₁`;
+        document.getElementById('valI2Out').textContent = `${(iRatio * 100).toFixed(1)}%`;
+        renderTab2Vec(dTheta);
+        renderTab2Graph(dTheta);
+      } else {
+        const d1 = Math.abs(state.t2.pmid - state.t2.p1);
+        const d2 = Math.abs(state.t2.p2 - state.t2.pmid);
+        const iMid = Math.pow(Math.cos(d1 * DEG), 2);
+        const iOut = iMid * Math.pow(Math.cos(d2 * DEG), 2);
+        document.getElementById('calc3T1').textContent = state.t2.p1;
+        document.getElementById('calc3Tm').textContent = state.t2.pmid;
+        document.getElementById('calc3T2').textContent = state.t2.p2;
+        document.getElementById('calc3D1').textContent = d1;
+        document.getElementById('calc3D2').textContent = d2;
+        document.getElementById('calc3Imid').textContent = `${(iMid * 100).toFixed(1)}%`;
+        document.getElementById('calc3Iout').textContent = `${(iOut * 100).toFixed(1)}%`;
+        document.getElementById('calc3Iout0').textContent = `${(iOut * 50).toFixed(1)}%`;
+      }
+    }
+
+    function renderTab2() {
+      const c2 = document.getElementById('canvas2');
+      const { w, h, ctx } = fitCanvas(c2);
+      if (!ctx) return;
+      ctx.clearRect(0, 0, w, h);
+
+      const cx = w * 0.5, cy = h * 0.52;
+      const sc = Math.min(w, h) / 390;
+      const { yaw, pitch, mode, p1, pmid, p2 } = state.t2;
+
+      // 光軸
+      const pL = project3D(-250, 0, 0, yaw, pitch, cx, cy, sc);
+      const pR = project3D(250, 0, 0, yaw, pitch, cx, cy, sc);
+      ctx.beginPath();
+      ctx.moveTo(pL.x, pL.y);
+      ctx.lineTo(pR.x, pR.y);
+      ctx.strokeStyle = 'rgba(148,163,184,0.3)';
+      ctx.setLineDash([4, 4]);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // 入射自然光 (-240 -> -120)
+      const cols = ['#F87171', '#FACC15', '#4ADE80', '#60A5FA', '#A78BFA'];
+      for (let i = 0; i < 5; i++) {
+        drawWave3D(ctx, -240, -120, i * 36, 38, cols[i], state.time + i, yaw, pitch, cx, cy, sc, false);
+      }
+
+      // 起偏片 P1 (-120)
+      drawPolarizer3D(ctx, -120, p1, 60, '#F59E0B', `P₁ (${p1}°)`, yaw, pitch, cx, cy, sc);
+
+      if (mode === 'two') {
+        const amp1 = 40;
+        const cos12 = Math.abs(Math.cos((p2 - p1) * DEG));
+        const amp2 = amp1 * cos12;
+        drawWave3D(ctx, -120, 100, p1, amp1, '#FBBF24', state.time, yaw, pitch, cx, cy, sc);
+        drawPolarizer3D(ctx, 100, p2, 60, '#6366F1', `P₂ (${p2}°)`, yaw, pitch, cx, cy, sc);
+        drawWave3D(ctx, 100, 230, p2, amp2, '#34D399', state.time, yaw, pitch, cx, cy, sc);
+        drawScreen3D(ctx, 235, 50, cos12 * cos12, yaw, pitch, cx, cy, sc);
+      } else {
+        const amp1 = 40;
+        const cos1m = Math.abs(Math.cos((pmid - p1) * DEG));
+        const ampMid = amp1 * cos1m;
+        const cosM2 = Math.abs(Math.cos((p2 - pmid) * DEG));
+        const ampOut = ampMid * cosM2;
+        const intensity = (cos1m * cosM2) ** 2;
+
+        drawWave3D(ctx, -120, 0, p1, amp1, '#FBBF24', state.time, yaw, pitch, cx, cy, sc);
+        drawPolarizer3D(ctx, 0, pmid, 60, '#14B8A6', `P_mid (${pmid}°)`, yaw, pitch, cx, cy, sc);
+        drawWave3D(ctx, 0, 120, pmid, ampMid, '#2DD4BF', state.time, yaw, pitch, cx, cy, sc);
+        drawPolarizer3D(ctx, 120, p2, 60, '#6366F1', `P₂ (${p2}°)`, yaw, pitch, cx, cy, sc);
+        drawWave3D(ctx, 120, 230, p2, ampOut, '#818CF8', state.time, yaw, pitch, cx, cy, sc);
+        drawScreen3D(ctx, 235, 50, intensity, yaw, pitch, cx, cy, sc);
+      }
+    }
+
+    function renderTab2Vec(dTheta) {
+      const c = document.getElementById('canvas2Vec');
+      const { w, h, ctx } = fitCanvas(c);
+      if (!ctx) return;
+      ctx.clearRect(0, 0, w, h);
+
+      const cx = w / 2, cy = h * 0.78, len = Math.min(w, h) * 0.62;
+      const rad = dTheta * DEG;
+
+      // P2 軸（水平基準或傾斜）
+      const p1x = cx, p1y = cy - len;
+      const p2DirX = Math.sin(rad), p2DirY = -Math.cos(rad);
+
+      // 畫 P2 參考軸
+      ctx.beginPath();
+      ctx.setLineDash([3, 3]);
+      ctx.moveTo(cx - p2DirX * 20, cy - p2DirY * 20);
+      ctx.lineTo(cx + p2DirX * (len + 12), cy + p2DirY * (len + 12));
+      ctx.strokeStyle = '#818CF8';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // E1 向量（垂直向上）
+      ctx.beginPath();
+      ctx.moveTo(cx, cy);
+      ctx.lineTo(p1x, p1y);
+      ctx.strokeStyle = '#FBBF24';
+      ctx.lineWidth = 3;
+      ctx.stroke();
+
+      // E2 投影向量
+      const proj = Math.cos(rad) * len;
+      const ex = cx + p2DirX * proj, ey = cy + p2DirY * proj;
+      // 投影垂線
+      ctx.beginPath();
+      ctx.setLineDash([2, 2]);
+      ctx.moveTo(p1x, p1y);
+      ctx.lineTo(ex, ey);
+      ctx.strokeStyle = 'rgba(255,255,255,0.4)';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.beginPath();
+      ctx.moveTo(cx, cy);
+      ctx.lineTo(ex, ey);
+      ctx.strokeStyle = '#34D399';
+      ctx.lineWidth = 3.5;
+      ctx.stroke();
+
+      ctx.fillStyle = '#FBBF24';
+      ctx.font = 'bold 11px sans-serif';
+      ctx.fillText('E₁', p1x + 5, p1y + 10);
+      ctx.fillStyle = '#34D399';
+      ctx.fillText('E₂', ex + 5, ey - 4);
+    }
+
+    function renderTab2Graph(dTheta) {
+      const c = document.getElementById('canvas2Graph');
+      const { w, h, ctx } = fitCanvas(c);
+      if (!ctx) return;
+      ctx.clearRect(0, 0, w, h);
+
+      const padL = 38, padR = 16, padT = 18, padB = 28;
+      const gw = w - padL - padR, gh = h - padT - padB;
+
+      // 座標軸
+      ctx.strokeStyle = '#CBD5E1';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(padL, padT);
+      ctx.lineTo(padL, padT + gh);
+      ctx.lineTo(padL + gw, padT + gh);
+      ctx.stroke();
+
+      // 刻度文字
+      ctx.fillStyle = '#64748B';
+      ctx.font = '10px monospace';
+      ctx.textAlign = 'center';
+      [0, 45, 90, 135, 180].forEach(deg => {
+        const x = padL + (deg / 180) * gw;
+        ctx.fillText(`${deg}°`, x, padT + gh + 16);
+      });
+      ctx.textAlign = 'right';
+      [0, 50, 100].forEach(pct => {
+        const y = padT + gh - (pct / 100) * gh;
+        ctx.fillText(`${pct}%`, padL - 5, y + 3);
+      });
+
+      // cos² 曲線
+      ctx.beginPath();
+      for (let deg = 0; deg <= 180; deg += 2) {
+        const x = padL + (deg / 180) * gw;
+        const y = padT + gh - Math.pow(Math.cos(deg * DEG), 2) * gh;
+        if (deg === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.strokeStyle = '#4F46E5';
+      ctx.lineWidth = 2.5;
+      ctx.stroke();
+
+      // 當前紅點
+      const curX = padL + (dTheta / 180) * gw;
+      const curY = padT + gh - Math.pow(Math.cos(dTheta * DEG), 2) * gh;
+      ctx.beginPath();
+      ctx.arc(curX, curY, 6, 0, Math.PI * 2);
+      ctx.fillStyle = '#EF4444';
+      ctx.fill();
+      ctx.strokeStyle = '#FFFFFF';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+    }
+
+    // =========================================================================
+    // Tab 3：透明膠帶孔雀變色魔術（Jones Calculus 雙折射）
+    // =========================================================================
+    function calcBirefringenceRGB(layers, alphaDeg, betaDeg, thetaScreenDeg = 0) {
+      // 每層透明膠帶光程差約 250 nm（2層=500nm 在 90° 時呈鮮豔紫紅、0° 時呈翠綠）
+      const gamma = layers * 250;
+      const lambdas = [650, 532, 460]; // R, G, B (nm)
+      const a = (alphaDeg - thetaScreenDeg) * DEG;
+      const b = (betaDeg - thetaScreenDeg) * DEG;
+      const cos2b = Math.cos(b) ** 2;
+      const sinTerm = Math.sin(2 * a) * Math.sin(2 * (alphaDeg - betaDeg) * DEG);
+
+      const T = lambdas.map(lam => {
+        const deltaHalf = (Math.PI * gamma) / lam;
+        let t = cos2b - sinTerm * (Math.sin(deltaHalf) ** 2);
+        return Math.max(0, Math.min(1, t));
+      });
+      return {
+        gamma,
+        r: T[0], g: T[1], b: T[2],
+        css: `rgb(${Math.round(T[0] * 255)}, ${Math.round(T[1] * 255)}, ${Math.round(T[2] * 255)})`
+      };
+    }
+
+    function toggleTabletPower() {
+      state.t3.powerOn = !state.t3.powerOn;
+      const btn = document.getElementById('btnTabletPower');
+      btn.textContent = state.t3.powerOn ? '⚡ 螢幕電源：開啟' : '🔌 螢幕電源：關閉（無偏振光）';
+      btn.className = state.t3.powerOn
+        ? 'px-3 py-1 rounded-lg text-xs font-bold bg-teal-600 text-white hover:bg-teal-700 transition cursor-pointer'
+        : 'px-3 py-1 rounded-lg text-xs font-bold bg-slate-700 text-slate-200 hover:bg-slate-600 transition cursor-pointer';
+      updateTab3UI();
+    }
+
+    function updateTab3Beta(val) {
+      state.t3.beta = Number(val);
+      document.getElementById('slider3Beta').value = state.t3.beta;
+      let desc = '';
+      if (state.t3.beta === 90) desc = ' (與螢幕正交)';
+      else if (state.t3.beta === 0 || state.t3.beta === 180) desc = ' (與螢幕平行)';
+      document.getElementById('val3Beta').textContent = `${state.t3.beta}°${desc}`;
+      updateTab3UI();
+    }
+
+    function setSelectedLayers(n) {
+      const f = state.t3.feathers[state.t3.selectedFeather];
+      if (f) f.layers = n;
+      updateTab3UI();
+    }
+
+    function updateTab3UI() {
+      const f = state.t3.feathers[state.t3.selectedFeather];
+      document.getElementById('selFeatherBadge').textContent = f.name;
+      document.getElementById('val3Alpha').textContent = `${f.alpha}°`;
+
+      // 更新層數按鈕高亮
+      document.querySelectorAll('.layer-btn').forEach((btn, idx) => {
+        if (idx + 1 === f.layers) {
+          btn.className = 'layer-btn py-1.5 rounded-lg text-xs font-bold border bg-indigo-600 text-white border-indigo-700 cursor-pointer';
+        } else {
+          btn.className = 'layer-btn py-1.5 rounded-lg text-xs font-bold border bg-white text-slate-600 border-warmborder hover:bg-indigo-50 cursor-pointer';
+        }
+      });
+
+      const res = state.t3.powerOn
+        ? calcBirefringenceRGB(f.layers, f.alpha, state.t3.beta)
+        : { gamma: f.layers * 250, r: 0, g: 0, b: 0, css: '#1E293B' };
+
+      document.getElementById('val3Gamma').textContent = `${res.gamma} nm`;
+      document.getElementById('val3TR').textContent = `${Math.round(res.r * 100)}%`;
+      document.getElementById('val3TG').textContent = `${Math.round(res.g * 100)}%`;
+      document.getElementById('val3TB').textContent = `${Math.round(res.b * 100)}%`;
+      document.getElementById('bar3TR').style.width = `${res.r * 100}%`;
+      document.getElementById('bar3TG').style.width = `${res.g * 100}%`;
+      document.getElementById('bar3TB').style.width = `${res.b * 100}%`;
+      document.getElementById('colorPreviewSwatch').style.backgroundColor = res.css;
+    }
+
+    function drawFeatherShape(ctx, shape, x, y, size) {
+      ctx.beginPath();
+      if (shape === 'diamond') {
+        ctx.moveTo(x, y - size);
+        ctx.lineTo(x + size * 0.72, y);
+        ctx.lineTo(x, y + size);
+        ctx.lineTo(x - size * 0.72, y);
+        ctx.closePath();
+      } else if (shape === 'heart') {
+        const s = size * 0.85;
+        ctx.moveTo(x, y + s * 0.75);
+        ctx.bezierCurveTo(x - s * 1.2, y, x - s * 0.8, y - s * 1.0, x, y - s * 0.35);
+        ctx.bezierCurveTo(x + s * 0.8, y - s * 1.0, x + s * 1.2, y, x, y + s * 0.75);
+        ctx.closePath();
+      } else if (shape === 'star') {
+        const spikes = 5, outer = size, inner = size * 0.48;
+        for (let i = 0; i < spikes * 2; i++) {
+          const r = i % 2 === 0 ? outer : inner;
+          const a = (i * Math.PI) / spikes - Math.PI / 2;
+          const px = x + Math.cos(a) * r, py = y + Math.sin(a) * r;
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.closePath();
+      }
+    }
+
+    function drawPeacockBody(ctx, cx, cy, isDark) {
+      ctx.save();
+      ctx.strokeStyle = isDark ? 'rgba(203, 213, 225, 0.55)' : '#1E293B';
+      ctx.lineWidth = 2.6;
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+
+      // 身體
+      ctx.beginPath();
+      ctx.ellipse(cx, cy + 32, 17, 22, 0.15, 0, Math.PI * 2);
+      ctx.stroke();
+
+      // 脖子與頭
+      ctx.beginPath();
+      ctx.moveTo(cx - 5, cy + 12);
+      ctx.quadraticCurveTo(cx - 10, cy - 10, cx - 2, cy - 22);
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.arc(cx - 1, cy - 28, 11, 0, Math.PI * 2);
+      ctx.stroke();
+
+      // 眼睛與喙
+      ctx.fillStyle = ctx.strokeStyle;
+      ctx.beginPath();
+      ctx.arc(cx - 4, cy - 30, 2, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.beginPath();
+      ctx.moveTo(cx - 11, cy - 27);
+      ctx.lineTo(cx - 19, cy - 24);
+      ctx.lineTo(cx - 10, cy - 22);
+      ctx.stroke();
+
+      // 雙腳
+      ctx.beginPath();
+      ctx.moveTo(cx - 6, cy + 53); ctx.lineTo(cx - 8, cy + 68);
+      ctx.moveTo(cx - 13, cy + 68); ctx.lineTo(cx - 3, cy + 68);
+      ctx.moveTo(cx + 6, cy + 53); ctx.lineTo(cx + 8, cy + 68);
+      ctx.moveTo(cx + 3, cy + 68); ctx.lineTo(cx + 13, cy + 68);
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function renderTab3() {
+      const c3 = document.getElementById('canvas3');
+      const { w, h, ctx } = fitCanvas(c3);
+      if (!ctx) return;
+      ctx.clearRect(0, 0, w, h);
+
+      const cx = w * 0.5, cy = h * 0.54;
+      const polX = state.t3.polX * w;
+      const polY = state.t3.polY * h;
+      const polR = Math.min(w, h) * 0.27;
+      state.t3.polR = polR;
+
+      // 1. 繪製平板 LCD 螢幕背景
+      if (state.t3.powerOn) {
+        const bgGrad = ctx.createLinearGradient(0, 0, w, h);
+        bgGrad.addColorStop(0, '#38BDF8');
+        bgGrad.addColorStop(0.55, '#0EA5E9');
+        bgGrad.addColorStop(1, '#0284C7');
+        ctx.fillStyle = bgGrad;
+        ctx.fillRect(0, 0, w, h);
+
+        // 平板鎖定畫面時間裝飾（呼應真實影片）
+        ctx.fillStyle = 'rgba(255,255,255,0.65)';
+        ctx.font = '700 44px Inter, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('11:56', w * 0.5, 56);
+        ctx.font = '500 12px "Noto Sans TC", sans-serif';
+        ctx.fillText('LCD 螢幕發出線性偏振白光 (0°)', w * 0.5, 76);
+      } else {
+        ctx.fillStyle = '#0F172A';
+        ctx.fillRect(0, 0, w, h);
+        ctx.fillStyle = 'rgba(148,163,184,0.45)';
+        ctx.font = 'bold 14px "Noto Sans TC", sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('平板電源已關閉（無偏振背光，透明膠帶無色）', w * 0.5, 42);
+      }
+
+      // 2. 繪製未覆蓋偏振片時的透明膠帶孔雀（近乎無色半透明反光質感）
+      state.t3.feathers.forEach((f, idx) => {
+        drawFeatherShape(ctx, f.shape, cx + f.dx, cy + f.dy, f.size);
+        ctx.fillStyle = state.t3.powerOn ? 'rgba(255,255,255,0.22)' : 'rgba(255,255,255,0.08)';
+        ctx.fill();
+        ctx.strokeStyle = idx === state.t3.selectedFeather ? '#F59E0B' : 'rgba(255,255,255,0.45)';
+        ctx.lineWidth = idx === state.t3.selectedFeather ? 2.5 : 1.2;
+        ctx.stroke();
+      });
+      drawPeacockBody(ctx, cx, cy, !state.t3.powerOn);
+
+      // 3. 繪製圓形手持偏振片內部（物理雙折射渲染）
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(polX, polY, polR, 0, Math.PI * 2);
+      ctx.clip();
+
+      const bgTrans = Math.cos(state.t3.beta * DEG) ** 2;
+      if (state.t3.powerOn) {
+        // 螢幕背景經偏振片後的暗化程度
+        ctx.fillStyle = `rgba(10, 15, 28, ${(1 - bgTrans) * 0.92})`;
+        ctx.fillRect(polX - polR, polY - polR, polR * 2, polR * 2);
+
+        // 每片膠帶羽毛依瓊斯矩陣渲染精確色彩
+        state.t3.feathers.forEach((f, idx) => {
+          const col = calcBirefringenceRGB(f.layers, f.alpha, state.t3.beta);
+          drawFeatherShape(ctx, f.shape, cx + f.dx, cy + f.dy, f.size);
+          ctx.fillStyle = col.css;
+          ctx.fill();
+          ctx.strokeStyle = idx === state.t3.selectedFeather ? '#FBBF24' : 'rgba(255,255,255,0.35)';
+          ctx.lineWidth = idx === state.t3.selectedFeather ? 2.5 : 1;
+          ctx.stroke();
+        });
+      } else {
+        ctx.fillStyle = 'rgba(0, 0, 0, 0.55)';
+        ctx.fillRect(polX - polR, polY - polR, polR * 2, polR * 2);
+      }
+
+      drawPeacockBody(ctx, cx, cy, !state.t3.powerOn || bgTrans < 0.35);
+
+      // 透光軸指示虛線
+      const bRad = state.t3.beta * DEG;
+      ctx.beginPath();
+      ctx.setLineDash([6, 5]);
+      ctx.moveTo(polX - Math.cos(bRad) * polR, polY - Math.sin(bRad) * polR);
+      ctx.lineTo(polX + Math.cos(bRad) * polR, polY + Math.sin(bRad) * polR);
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.45)';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.restore();
+
+      // 4. 繪製偏振片外框與可愛粉紅/藍手持柄
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(polX, polY, polR, 0, Math.PI * 2);
+      ctx.strokeStyle = '#64748B';
+      ctx.lineWidth = 5;
+      ctx.stroke();
+
+      // 手柄（隨角度 beta 旋轉）
+      const handleAng = (state.t3.beta - 90) * DEG;
+      ctx.translate(polX, polY);
+      ctx.rotate(handleAng);
+
+      // 粉紅手持柄
+      ctx.fillStyle = '#F43F5E';
+      ctx.beginPath();
+      ctx.roundRect(polR - 2, -16, 68, 32, 10);
+      ctx.fill();
+      ctx.strokeStyle = '#BE123C';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // 藍色連接扣
+      ctx.fillStyle = '#3B82F6';
+      ctx.beginPath();
+      ctx.roundRect(polR - 8, -20, 16, 40, 6);
+      ctx.fill();
+
+      // 小愛心裝飾
+      ctx.fillStyle = '#FDE047';
+      ctx.beginPath();
+      ctx.arc(polR + 34, 0, 7, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    // =========================================================================
+    // Tab 4：生活應用與隨堂測驗
+    // =========================================================================
+    function setAppTab(n) {
+      state.t4.appTab = n;
+      for (let i = 1; i <= 3; i++) {
+        const btn = document.getElementById(`appBtn${i}`);
+        const ctrl = document.getElementById(`appCtrl${i}`);
+        if (i === n) {
+          btn.className = 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-amber-600 text-white shadow-sm cursor-pointer';
+          ctrl.classList.remove('hidden');
+        } else {
+          btn.className = 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white text-slate-600 border border-warmborder hover:bg-amber-50 cursor-pointer';
+          ctrl.classList.add('hidden');
+        }
+      }
+      updateApp4();
+    }
+
+    function setLcdVoltage(v) {
+      state.t4.lcdVoltage = v;
+      document.getElementById('btnLcd0').className = v === 0
+        ? 'py-2.5 px-3 rounded-xl text-xs font-bold border bg-teal-600 text-white border-teal-700 cursor-pointer'
+        : 'py-2.5 px-3 rounded-xl text-xs font-bold border bg-warmbg text-slate-600 border-warmborder cursor-pointer';
+      document.getElementById('btnLcd5').className = v === 5
+        ? 'py-2.5 px-3 rounded-xl text-xs font-bold border bg-slate-800 text-white border-slate-900 cursor-pointer'
+        : 'py-2.5 px-3 rounded-xl text-xs font-bold border bg-warmbg text-slate-600 border-warmborder cursor-pointer';
+    }
+
+    function updateApp4() {
+      state.t4.sunglassAngle = Number(document.getElementById('slider4Sunglass').value);
+      const a = state.t4.sunglassAngle;
+      document.getElementById('val4Sunglass').textContent =
+        a < 20 ? `${a}° (水平，眩光強烈)` : a > 75 ? `${a}° (垂直，清晰見魚！)` : `${a}° (部分濾除)`;
+
+      state.t4.stressLevel = Number(document.getElementById('slider4Stress').value);
+      document.getElementById('val4Stress').textContent = `${state.t4.stressLevel}%`;
+    }
+
+    function renderTab4() {
+      const c4 = document.getElementById('canvas4');
+      const { w, h, ctx } = fitCanvas(c4);
+      if (!ctx) return;
+      ctx.clearRect(0, 0, w, h);
+
+      if (state.t4.appTab === 1) {
+        // 1. 偏光太陽眼鏡除眩光
+        const waterGrad = ctx.createLinearGradient(0, 0, 0, h);
+        waterGrad.addColorStop(0, '#0284C7');
+        waterGrad.addColorStop(1, '#0F766E');
+        ctx.fillStyle = waterGrad;
+        ctx.fillRect(0, 0, w, h);
+
+        // 水底游魚
+        for (let i = 0; i < 4; i++) {
+          const fx = ((state.time * 28 + i * 110) % (w + 80)) - 40;
+          const fy = h * 0.35 + i * 42 + Math.sin(state.time * 2 + i) * 8;
+          ctx.fillStyle = i % 2 === 0 ? '#FB923C' : '#FACC15';
+          ctx.beginPath();
+          ctx.ellipse(fx, fy, 18, 9, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.beginPath();
+          ctx.moveTo(fx - 16, fy);
+          ctx.lineTo(fx - 26, fy - 8);
+          ctx.lineTo(fx - 26, fy + 8);
+          ctx.closePath();
+          ctx.fill();
+        }
+
+        // 水平偏振強眩光（隨鏡片垂直角度 90° 消失）
+        const glare = Math.cos(state.t4.sunglassAngle * DEG) ** 2;
+        if (glare > 0.02) {
+          ctx.fillStyle = `rgba(255, 255, 255, ${glare * 0.88})`;
+          ctx.fillRect(0, 0, w, h);
+          // 反光條紋
+          ctx.fillStyle = `rgba(254, 240, 138, ${glare * 0.6})`;
+          for (let y = 20; y < h; y += 36) {
+            ctx.fillRect(0, y + Math.sin(state.time + y) * 5, w, 12);
+          }
+        }
+
+        // 標示
+        ctx.fillStyle = glare > 0.5 ? '#0F172A' : '#FFFFFF';
+        ctx.font = 'bold 13px "Noto Sans TC", sans-serif';
+        ctx.fillText(`水面水平眩光強度：${Math.round(glare * 100)}%`, 16, 26);
+
+      } else if (state.t4.appTab === 2) {
+        // 2. LCD 液晶螢幕顯像
+        const isBright = state.t4.lcdVoltage === 0;
+        const yMid = h * 0.52;
+        const xs = [w * 0.14, w * 0.32, w * 0.52, w * 0.72, w * 0.88];
+
+        // 光路箭頭
+        ctx.strokeStyle = isBright ? '#FDE047' : '#64748B';
+        ctx.lineWidth = 4;
+        ctx.beginPath();
+        ctx.moveTo(xs[0], yMid);
+        ctx.lineTo(isBright ? xs[4] : xs[3], yMid);
+        ctx.stroke();
+
+        // 元件方塊
+        const labels = ['背光源', '下偏振片\n(水平)', isBright ? '液晶層\n(扭轉 90°)' : '液晶層\n(拉直 0°)', '上偏振片\n(垂直)', isBright ? '像素：亮' : '像素：暗'];
+        const colors = ['#F59E0B', '#3B82F6', '#14B8A6', '#6366F1', isBright ? '#FDE047' : '#1E293B'];
+
+        xs.forEach((x, i) => {
+          ctx.fillStyle = colors[i];
+          ctx.beginPath();
+          ctx.roundRect(x - 24, yMid - 45, 48, 90, 10);
+          ctx.fill();
+          ctx.strokeStyle = '#FFFFFF';
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+
+          ctx.fillStyle = '#E2E8F0';
+          ctx.font = 'bold 11px "Noto Sans TC", sans-serif';
+          ctx.textAlign = 'center';
+          labels[i].split('\n').forEach((line, li) => {
+            ctx.fillText(line, x, yMid + 65 + li * 15);
+          });
+        });
+        ctx.textAlign = 'left';
+
+      } else {
+        // 3. 塑膠尺應力分析（光彈性）
+        const bend = state.t4.stressLevel / 100;
+        const rx = w * 0.12, rw = w * 0.76, ry = h * 0.52, rh = 58;
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(rx, ry - rh / 2);
+        ctx.quadraticCurveTo(w * 0.5, ry - rh / 2 - bend * 55, rx + rw, ry - rh / 2);
+        ctx.lineTo(rx + rw, ry + rh / 2);
+        ctx.quadraticCurveTo(w * 0.5, ry + rh / 2 - bend * 55, rx, ry + rh / 2);
+        ctx.closePath();
+
+        if (bend < 0.05) {
+          ctx.fillStyle = 'rgba(148, 163, 184, 0.25)';
+          ctx.fill();
+        } else {
+          // 應力集中彩色條紋
+          const g = ctx.createRadialGradient(w * 0.5, ry - bend * 25, 5, w * 0.5, ry - bend * 25, rw * 0.55);
+          g.addColorStop(0, `hsl(${(bend * 320) % 360}, 90%, 60%)`);
+          g.addColorStop(0.25, `hsl(${(bend * 320 + 90) % 360}, 90%, 55%)`);
+          g.addColorStop(0.5, `hsl(${(bend * 320 + 180) % 360}, 85%, 55%)`);
+          g.addColorStop(0.75, `hsl(${(bend * 320 + 260) % 360}, 80%, 50%)`);
+          g.addColorStop(1, 'rgba(30, 41, 59, 0.7)');
+          ctx.fillStyle = g;
+          ctx.fill();
+        }
+        ctx.strokeStyle = 'rgba(255,255,255,0.6)';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = '#CBD5E1';
+        ctx.font = 'bold 12px "Noto Sans TC", sans-serif';
+        ctx.fillText('正交偏振片間的透明塑膠尺（彎折處產生彩色應力條紋）', 16, 26);
+        ctx.restore();
+      }
+    }
+
+    // 隨堂測驗題庫
+    const quizData = [
+      {
+        q: '1. 將自然光照射到「單片」偏振片，若持續旋轉此偏振片，穿透光強度會如何變化？',
+        options: ['由最亮變全黑再變亮', '恆定維持入射光強的一半 (50%)', '恆定維持 100% 不變'],
+        ans: 1,
+        exp: '自然光在各個方向均勻振動，無論單片偏振片轉到哪個角度，透射光強恆為 50%，僅振動方向跟著旋轉。'
+      },
+      {
+        q: '2. 兩片正交（0° 與 90°）的偏振片完全不透光。若在中間插入第三片 45° 偏振片，結果會如何？',
+        options: ['依然完全不透光 (0%)', '反而變亮，透出 I₁ 的 25%', '變成 100% 全亮'],
+        ans: 1,
+        exp: '中間片將偏振方向重新導向至 45°，經兩次 cos²(45°) = 0.5 計算後，最終透出 0.5 × 0.5 = 25% I₁ 的亮光！'
+      },
+      {
+        q: '3. 在平板 LCD 螢幕上貼透明膠帶，用偏振片觀看會出現彩色，將偏振片轉 90° 顏色會變互補色，原因是？',
+        options: ['膠帶含有特殊螢光染料', '光的折射造成彩虹色散', '膠帶的雙折射使不同波長光產生不同相位差（色偏振）'],
+        ans: 2,
+        exp: 'LCD 發出線性偏振光，透明膠帶具雙折射特性，使紅綠藍光產生不同相位延遲，經檢偏片干涉篩選而顯色。'
+      }
+    ];
+
+    function renderQuiz() {
+      const container = document.getElementById('quizContainer');
+      container.innerHTML = quizData.map((item, qi) => `
+        <div class="p-4 rounded-2xl bg-warmbg border border-warmborder flex flex-col justify-between">
+          <div>
+            <p class="text-sm font-bold text-warmtext mb-3 leading-snug">${item.q}</p>
+            <div class="space-y-2">
+              ${item.options.map((opt, oi) => `
+                <button onclick="answerQuiz(${qi}, ${oi}, this)" class="qbtn-${qi} w-full text-left px-3 py-2 rounded-xl text-xs font-medium bg-white border border-warmborder hover:bg-amber-50 transition cursor-pointer">
+                  ${opt}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+          <div id="qexp-${qi}" class="hidden mt-3 p-2.5 rounded-xl text-xs leading-relaxed"></div>
+        </div>
+      `).join('');
+    }
+
+    function answerQuiz(qi, oi, btn) {
+      const item = quizData[qi];
+      const expBox = document.getElementById(`qexp-${qi}`);
+      document.querySelectorAll(`.qbtn-${qi}`).forEach(b => {
+        b.classList.remove('bg-emerald-100', 'border-emerald-500', 'bg-rose-100', 'border-rose-500');
+      });
+      if (oi === item.ans) {
+        btn.classList.add('bg-emerald-100', 'border-emerald-500');
+        expBox.className = 'mt-3 p-2.5 rounded-xl text-xs leading-relaxed bg-emerald-50 text-emerald-900 border border-emerald-200';
+        expBox.innerHTML = `<b>✅ 答對了！</b>${item.exp}`;
+      } else {
+        btn.classList.add('bg-rose-100', 'border-rose-500');
+        expBox.className = 'mt-3 p-2.5 rounded-xl text-xs leading-relaxed bg-rose-50 text-rose-900 border border-rose-200';
+        expBox.innerHTML = `<b>❌ 再想想喔！</b>${item.exp}`;
+      }
+    }
+
+    function resetQuiz() {
+      renderQuiz();
+    }
+
+    // =========================================================================
+    // Pointer Events 綁定（3D 畫布旋轉 & Tab 3 偏振片拖動旋轉/點擊羽毛）
+    // =========================================================================
+    function bind3DDrag(canvasId, targetState) {
+      const el = document.getElementById(canvasId);
+      el.addEventListener('pointerdown', (e) => {
+        el.setPointerCapture(e.pointerId);
+        targetState.dragging = true;
+        targetState.lastX = e.clientX;
+        targetState.lastY = e.clientY;
+      });
+      el.addEventListener('pointermove', (e) => {
+        if (!targetState.dragging) return;
+        const dx = e.clientX - targetState.lastX;
+        const dy = e.clientY - targetState.lastY;
+        targetState.yaw += dx * 0.008;
+        targetState.pitch = Math.max(-1.4, Math.min(1.4, targetState.pitch + dy * 0.008));
+        targetState.lastX = e.clientX;
+        targetState.lastY = e.clientY;
+      });
+      el.addEventListener('pointerup', () => targetState.dragging = false);
+      el.addEventListener('pointercancel', () => targetState.dragging = false);
+    }
+
+    function bindTab3Pointer() {
+      const el = document.getElementById('canvas3');
+      let downX = 0, downY = 0;
+
+      el.addEventListener('pointerdown', (e) => {
+        const rect = el.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        downX = x; downY = y;
+
+        const polX = state.t3.polX * rect.width;
+        const polY = state.t3.polY * rect.height;
+        const dist = Math.hypot(x - polX, y - polY);
+
+        // 檢查是否點到手柄區域（旋轉）
+        const handleAng = (state.t3.beta - 90) * DEG;
+        const hx = polX + Math.cos(handleAng) * (state.t3.polR + 34);
+        const hy = polY + Math.sin(handleAng) * (state.t3.polR + 34);
+        if (Math.hypot(x - hx, y - hy) < 42) {
+          state.t3.dragMode = 'rotate';
+          el.setPointerCapture(e.pointerId);
+          return;
+        }
+        // 檢查是否點到圓盤（移動）
+        if (dist <= state.t3.polR) {
+          state.t3.dragMode = 'move';
+          el.setPointerCapture(e.pointerId);
+        }
+      });
+
+      el.addEventListener('pointermove', (e) => {
+        if (!state.t3.dragMode) return;
+        const rect = el.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        if (state.t3.dragMode === 'move') {
+          state.t3.polX = Math.max(0.15, Math.min(0.85, x / rect.width));
+          state.t3.polY = Math.max(0.2, Math.min(0.85, y / rect.height));
+        } else if (state.t3.dragMode === 'rotate') {
+          const polX = state.t3.polX * rect.width;
+          const polY = state.t3.polY * rect.height;
+          let deg = Math.round((Math.atan2(y - polY, x - polX) / DEG + 90 + 360) % 180);
+          updateTab3Beta(deg);
+        }
+      });
+
+      el.addEventListener('pointerup', (e) => {
+        const rect = el.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        // 若幾乎沒有拖曳，視為點擊羽毛（切換選中與層數）
+        if (Math.hypot(x - downX, y - downY) < 8) {
+          const cx = rect.width * 0.5, cy = rect.height * 0.54;
+          for (let i = 0; i < state.t3.feathers.length; i++) {
+            const f = state.t3.feathers[i];
+            if (Math.hypot(x - (cx + f.dx), y - (cy + f.dy)) < f.size + 8) {
+              if (state.t3.selectedFeather === i) {
+                f.layers = (f.layers % 5) + 1; // 循環 1~5 層
+              } else {
+                state.t3.selectedFeather = i;
+              }
+              updateTab3UI();
+              break;
+            }
+          }
+        }
+        state.t3.dragMode = null;
+      });
+    }
+
+    // =========================================================================
+    // 主動畫迴圈與初始化
+    // =========================================================================
+    function animate() {
+      if (state.isPlaying) {
+        state.time += state.isSlowMo ? 0.025 : 0.075;
+      }
+      if (state.activeTab === 1) renderTab1();
+      else if (state.activeTab === 2) renderTab2();
+      else if (state.activeTab === 3) renderTab3();
+      else if (state.activeTab === 4) renderTab4();
+
+      requestAnimationFrame(animate);
+    }
+
+    window.onload = function () {
+      bind3DDrag('canvas1', state.t1);
+      bind3DDrag('canvas2', state.t2);
+      bindTab3Pointer();
+
+      switchTab(1);
+      setTab2Mode('two');
+      updateTab3UI();
+      setAppTab(1);
+      setLcdVoltage(0);
+      renderQuiz();
+
+      animate();
+    };
+  </script>
+</body>
+</html>

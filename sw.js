@@ -1,4 +1,4 @@
-const cacheName = 'hwaba-e6902d7cddd9';
+const cacheName = 'hwaba-0fb56ee98b90';
 const files = [
     "index.html",
     "portal.webmanifest",
@@ -21,6 +21,7 @@ const files = [
     "waves/longitudinal%20wave.html",
     "waves/transverse%20wave.html",
     "optics/optical%20platform.html",
+    "optics/polarized-light.html",
     "thermodynamics/01-thermometer-equilibrium.html",
     "thermodynamics/02-heating-curve-latent-heat.html",
     "thermodynamics/03-conduction-bimetal.html",
